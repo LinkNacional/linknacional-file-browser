@@ -2,7 +2,7 @@
 Contributors: linknacional
 Tags: document library, file browser, documents, pdf viewer, folders
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.1.1
 Requires PHP: 8.2
 License: GPLv2 or later
