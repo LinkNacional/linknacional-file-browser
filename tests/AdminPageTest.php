@@ -78,6 +78,14 @@ class AdminPageTest extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'min-width: 0', $css, 'Itens do grid precisam de min-width: 0 para não estourar.' );
 	}
 
+
+	public function test_help_grid_has_no_empty_column_on_desktop() {
+		$css = file_get_contents( dirname( __DIR__ ) . '/admin/css/linknacional-filebrowser-admin.css' );
+
+		$this->assertStringContainsString( 'grid-template-columns: repeat(2, minmax(0, 1fr))', $css, 'O grid da Ajuda deve ter duas colunas; com auto-fit sobram três e a terceira fica vazia ao lado dos dois cards.' );
+		$this->assertStringNotContainsString( 'minmax(320px, 1fr)', $css, 'O minmax(320px) cria uma coluna extra vazia no desktop.' );
+	}
+
 	public function test_menu_and_heading_use_the_new_plugin_name() {
 		wp_set_current_user( self::factory()->user->create( array( 'role' => 'administrator' ) ) );
 

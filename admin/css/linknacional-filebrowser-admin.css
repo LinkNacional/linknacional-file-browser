@@ -1156,7 +1156,7 @@
 /* ------------------------------- Help ----------------------------- */
 .lkn-fb-help-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: 18px;
 	margin-top: 18px;
 }
@@ -1231,6 +1231,7 @@
 
 /* ---------------------------- Responsive -------------------------- */
 @media (max-width: 782px) {
+	.lkn-fb-help-grid { grid-template-columns: minmax(0, 1fr); }
 	.lkn-fb-body { flex-direction: column; }
 	.lkn-fb-sidebar { width: 100%; border-right: none; border-bottom: 1px solid var(--lkn-fb-border); max-height: 220px; }
 	.lkn-fb-logo { display: none; }
