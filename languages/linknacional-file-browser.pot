@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Link Nacional File Browser 1.1.0\n"
+"Project-Id-Version: Document Library – File Browser 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-browser\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-30T16:51:50+00:00\n"
+"POT-Creation-Date: 2026-12-18T15:38:45+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: linknacional-file-browser\n"
@@ -40,24 +40,24 @@ msgid "https://www.linknacional.com.br/"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:37
-#: admin/LinkNacionalFilebrowserAdmin.php:116
-#: admin/LinkNacionalFilebrowserAdmin.php:981
+#: admin/LinkNacionalFilebrowserAdmin.php:121
+#: admin/LinkNacionalFilebrowserAdmin.php:998
 #: admin/partials/linknacional-filebrowser-admin-display.php:66
-#: public/LinkNacionalFilebrowserPublic.php:259
-#: public/LinkNacionalFilebrowserPublic.php:296
-#: public/LinkNacionalFilebrowserPublic.php:360
-#: public/LinkNacionalFilebrowserPublic.php:756
-#: public/LinkNacionalFilebrowserPublic.php:779
+#: public/LinkNacionalFilebrowserPublic.php:261
+#: public/LinkNacionalFilebrowserPublic.php:298
+#: public/LinkNacionalFilebrowserPublic.php:363
+#: public/LinkNacionalFilebrowserPublic.php:765
+#: public/LinkNacionalFilebrowserPublic.php:788
 msgid "Home"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:38
-#: public/LinkNacionalFilebrowserPublic.php:260
+#: public/LinkNacionalFilebrowserPublic.php:262
 msgid "Folder"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:39
-#: public/LinkNacionalFilebrowserPublic.php:271
+#: public/LinkNacionalFilebrowserPublic.php:273
 msgid "items"
 msgstr ""
 
@@ -79,7 +79,7 @@ msgid "Uploading files…"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:44
-#: public/LinkNacionalFilebrowserPublic.php:265
+#: public/LinkNacionalFilebrowserPublic.php:267
 msgid "This folder is empty"
 msgstr ""
 
@@ -92,7 +92,7 @@ msgid "No matching items"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:47
-#: public/LinkNacionalFilebrowserPublic.php:262
+#: public/LinkNacionalFilebrowserPublic.php:264
 msgid "Could not load contents"
 msgstr ""
 
@@ -133,12 +133,12 @@ msgid "Show Subfolders"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:57
-#: public/LinkNacionalFilebrowserPublic.php:300
+#: public/LinkNacionalFilebrowserPublic.php:302
 msgid "Show folders"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:58
-#: public/LinkNacionalFilebrowserPublic.php:301
+#: public/LinkNacionalFilebrowserPublic.php:303
 msgid "Hide folders"
 msgstr ""
 
@@ -151,26 +151,26 @@ msgid "Confirm"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:61
-#: admin/partials/linknacional-filebrowser-admin-display.php:253
-#: admin/partials/linknacional-filebrowser-admin-display.php:273
-#: admin/partials/linknacional-filebrowser-admin-display.php:289
-#: admin/partials/linknacional-filebrowser-admin-display.php:301
+#: admin/partials/linknacional-filebrowser-admin-display.php:258
+#: admin/partials/linknacional-filebrowser-admin-display.php:278
+#: admin/partials/linknacional-filebrowser-admin-display.php:294
+#: admin/partials/linknacional-filebrowser-admin-display.php:306
 msgid "Cancel"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:62
-#: admin/partials/linknacional-filebrowser-admin-display.php:274
+#: admin/partials/linknacional-filebrowser-admin-display.php:279
 msgid "Save"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:63
-#: admin/partials/linknacional-filebrowser-admin-display.php:254
+#: admin/partials/linknacional-filebrowser-admin-display.php:259
 msgid "Create folder"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:64
 #: admin/LinkNacionalFilebrowserAdmin.php:73
-#: admin/partials/linknacional-filebrowser-admin-display.php:264
+#: admin/partials/linknacional-filebrowser-admin-display.php:269
 msgid "Rename"
 msgstr ""
 
@@ -183,38 +183,38 @@ msgid "Delete file"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:67
-#: public/LinkNacionalFilebrowserPublic.php:272
+#: public/LinkNacionalFilebrowserPublic.php:274
 msgid "Open"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:68
-#: public/LinkNacionalFilebrowserPublic.php:231
-#: public/LinkNacionalFilebrowserPublic.php:273
+#: public/LinkNacionalFilebrowserPublic.php:233
+#: public/LinkNacionalFilebrowserPublic.php:275
 msgid "Download"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:69
-#: public/LinkNacionalFilebrowserPublic.php:283
+#: public/LinkNacionalFilebrowserPublic.php:285
 msgid "Copy link"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:70
-#: admin/partials/linknacional-filebrowser-admin-display.php:284
+#: admin/partials/linknacional-filebrowser-admin-display.php:289
 msgid "Move to…"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:71
-#: public/LinkNacionalFilebrowserPublic.php:282
+#: public/LinkNacionalFilebrowserPublic.php:284
 msgid "Preview"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:72
-#: public/LinkNacionalFilebrowserPublic.php:284
+#: public/LinkNacionalFilebrowserPublic.php:286
 msgid "More actions"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:74
-#: admin/partials/linknacional-filebrowser-admin-display.php:249
+#: admin/partials/linknacional-filebrowser-admin-display.php:254
 msgid "Folder name"
 msgstr ""
 
@@ -230,675 +230,680 @@ msgstr ""
 msgid "Delete selected items"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:78
-#: admin/LinkNacionalFilebrowserAdmin.php:141
+#. translators: %s: item name
+#: admin/LinkNacionalFilebrowserAdmin.php:79
+#: admin/LinkNacionalFilebrowserAdmin.php:148
 #, php-format
 msgid "“%s” will be permanently deleted. This cannot be undone."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:79
+#: admin/LinkNacionalFilebrowserAdmin.php:80
 msgid "Everything inside this folder will be deleted too."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:80
+#. translators: %d: number of items
+#: admin/LinkNacionalFilebrowserAdmin.php:82
 #, php-format
 msgid "%d items will be permanently deleted. This cannot be undone."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:81
+#: admin/LinkNacionalFilebrowserAdmin.php:83
 msgid "Delete"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:82
-#: public/LinkNacionalFilebrowserPublic.php:286
+#: admin/LinkNacionalFilebrowserAdmin.php:84
+#: public/LinkNacionalFilebrowserPublic.php:288
 msgid "Link copied to clipboard"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:83
-#: public/LinkNacionalFilebrowserPublic.php:287
+#: admin/LinkNacionalFilebrowserAdmin.php:85
+#: public/LinkNacionalFilebrowserPublic.php:289
 msgid "Copy this link:"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:84
+#. translators: %d: number of selected items
+#: admin/LinkNacionalFilebrowserAdmin.php:87
 #, php-format
 msgid "%d selected"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:85
+#: admin/LinkNacionalFilebrowserAdmin.php:88
 msgid "Move here"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:86
+#. translators: %s: item name
+#: admin/LinkNacionalFilebrowserAdmin.php:90
 #, php-format
 msgid "“%s” moved"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:87
+#: admin/LinkNacionalFilebrowserAdmin.php:91
 msgid "Could not move the item"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:88
+#: admin/LinkNacionalFilebrowserAdmin.php:92
 msgid "Drop files to upload"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:89
+#: admin/LinkNacionalFilebrowserAdmin.php:93
 msgid "Upload complete"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:90
+#: admin/LinkNacionalFilebrowserAdmin.php:94
 msgid "Some files could not be uploaded"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:91
+#: admin/LinkNacionalFilebrowserAdmin.php:95
 msgid "Error uploading files"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:92
+#: admin/LinkNacionalFilebrowserAdmin.php:96
 msgid "Upload failed"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:93
+#: admin/LinkNacionalFilebrowserAdmin.php:97
 msgid "Retry"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:94
+#: admin/LinkNacionalFilebrowserAdmin.php:98
 msgid "Clear"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:95
+#: admin/LinkNacionalFilebrowserAdmin.php:99
 #: admin/partials/linknacional-filebrowser-admin-display.php:161
-#: admin/partials/linknacional-filebrowser-admin-display.php:246
-#: admin/partials/linknacional-filebrowser-admin-display.php:263
-#: admin/partials/linknacional-filebrowser-admin-display.php:283
-#: public/LinkNacionalFilebrowserPublic.php:230
-#: public/LinkNacionalFilebrowserPublic.php:285
+#: admin/partials/linknacional-filebrowser-admin-display.php:251
+#: admin/partials/linknacional-filebrowser-admin-display.php:268
+#: admin/partials/linknacional-filebrowser-admin-display.php:288
+#: public/LinkNacionalFilebrowserPublic.php:232
+#: public/LinkNacionalFilebrowserPublic.php:287
 msgid "Close"
 msgstr ""
 
 #. translators: %s: folder name
-#: admin/LinkNacionalFilebrowserAdmin.php:96
-#: admin/LinkNacionalFilebrowserAdmin.php:292
+#: admin/LinkNacionalFilebrowserAdmin.php:101
+#: admin/LinkNacionalFilebrowserAdmin.php:299
 #, php-format
 msgid "Folder “%s” created"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:97
+#: admin/LinkNacionalFilebrowserAdmin.php:102
 msgid "Folder renamed"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:98
+#: admin/LinkNacionalFilebrowserAdmin.php:103
 msgid "File renamed"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:99
+#: admin/LinkNacionalFilebrowserAdmin.php:104
 msgid "Deleted"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:100
+#: admin/LinkNacionalFilebrowserAdmin.php:105
 msgid "Some items could not be deleted"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:101
+#: admin/LinkNacionalFilebrowserAdmin.php:106
 msgid "Could not delete the items"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:102
+#: admin/LinkNacionalFilebrowserAdmin.php:107
 msgid "It is already in this folder"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:103
+#: admin/LinkNacionalFilebrowserAdmin.php:108
 msgid "File type not allowed"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:104
+#: admin/LinkNacionalFilebrowserAdmin.php:109
 msgid "Migrating…"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:105
+#: admin/LinkNacionalFilebrowserAdmin.php:110
 #: admin/partials/linknacional-filebrowser-admin-display.php:52
 msgid "Migrate Now"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:106
+#: admin/LinkNacionalFilebrowserAdmin.php:111
 msgid "Migration failed. Please try again."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:107
+#: admin/LinkNacionalFilebrowserAdmin.php:112
 msgid "just now"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:108
+#: admin/LinkNacionalFilebrowserAdmin.php:113
 #: admin/partials/linknacional-filebrowser-admin-display.php:167
-#: public/LinkNacionalFilebrowserPublic.php:288
+#: public/LinkNacionalFilebrowserPublic.php:290
 msgid "Details"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:109
-#: admin/partials/linknacional-filebrowser-admin-display.php:266
-#: public/LinkNacionalFilebrowserPublic.php:289
+#: admin/LinkNacionalFilebrowserAdmin.php:114
+#: admin/partials/linknacional-filebrowser-admin-display.php:271
+#: public/LinkNacionalFilebrowserPublic.php:291
 msgid "Name"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:110
-#: public/LinkNacionalFilebrowserPublic.php:290
+#: admin/LinkNacionalFilebrowserAdmin.php:115
+#: public/LinkNacionalFilebrowserPublic.php:292
 msgid "Type"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:111
-#: public/LinkNacionalFilebrowserPublic.php:291
+#: admin/LinkNacionalFilebrowserAdmin.php:116
+#: public/LinkNacionalFilebrowserPublic.php:293
 msgid "Size"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:112
-#: public/LinkNacionalFilebrowserPublic.php:292
+#: admin/LinkNacionalFilebrowserAdmin.php:117
+#: public/LinkNacionalFilebrowserPublic.php:294
 msgid "Location"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:113
-#: public/LinkNacionalFilebrowserPublic.php:293
+#: admin/LinkNacionalFilebrowserAdmin.php:118
+#: public/LinkNacionalFilebrowserPublic.php:295
 msgid "Modified"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:114
+#: admin/LinkNacionalFilebrowserAdmin.php:119
 #: admin/partials/linknacional-filebrowser-admin-display.php:172
-#: public/LinkNacionalFilebrowserPublic.php:294
+#: public/LinkNacionalFilebrowserPublic.php:296
 msgid "Copy URL"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:115
+#: admin/LinkNacionalFilebrowserAdmin.php:120
 #: admin/partials/linknacional-filebrowser-admin-display.php:178
-#: public/LinkNacionalFilebrowserPublic.php:295
+#: public/LinkNacionalFilebrowserPublic.php:297
 msgid "Quick actions"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:117
+#: admin/LinkNacionalFilebrowserAdmin.php:122
 #: admin/partials/linknacional-filebrowser-admin-display.php:69
-#: public/LinkNacionalFilebrowserPublic.php:297
-#: public/LinkNacionalFilebrowserPublic.php:363
+#: public/LinkNacionalFilebrowserPublic.php:299
+#: public/LinkNacionalFilebrowserPublic.php:366
 msgid "Favorites"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:118
+#: admin/LinkNacionalFilebrowserAdmin.php:123
 #: admin/partials/linknacional-filebrowser-admin-display.php:72
-#: public/LinkNacionalFilebrowserPublic.php:298
-#: public/LinkNacionalFilebrowserPublic.php:366
+#: public/LinkNacionalFilebrowserPublic.php:300
+#: public/LinkNacionalFilebrowserPublic.php:369
 msgid "Recent"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:119
+#: admin/LinkNacionalFilebrowserAdmin.php:124
 #: admin/partials/linknacional-filebrowser-admin-display.php:75
-#: public/LinkNacionalFilebrowserPublic.php:299
+#: public/LinkNacionalFilebrowserPublic.php:301
 msgid "Trash"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:120
+#: admin/LinkNacionalFilebrowserAdmin.php:125
 #: admin/partials/linknacional-filebrowser-admin-display.php:81
-#: public/LinkNacionalFilebrowserPublic.php:302
-#: public/LinkNacionalFilebrowserPublic.php:371
+#: public/LinkNacionalFilebrowserPublic.php:304
+#: public/LinkNacionalFilebrowserPublic.php:374
 msgid "Folders"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:121
+#: admin/LinkNacionalFilebrowserAdmin.php:126
 #: admin/partials/linknacional-filebrowser-admin-display.php:82
 msgid "New folder"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:122
+#: admin/LinkNacionalFilebrowserAdmin.php:127
 #: admin/partials/linknacional-filebrowser-admin-display.php:130
 msgid "Upload files"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:123
+#: admin/LinkNacionalFilebrowserAdmin.php:128
 #: admin/partials/linknacional-filebrowser-admin-display.php:131
 msgid "Click to browse or drag files here"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:124
-#: public/LinkNacionalFilebrowserPublic.php:303
+#: admin/LinkNacionalFilebrowserAdmin.php:129
+#: public/LinkNacionalFilebrowserPublic.php:305
 msgid "No favorites yet"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:125
-#: public/LinkNacionalFilebrowserPublic.php:304
+#: admin/LinkNacionalFilebrowserAdmin.php:130
+#: public/LinkNacionalFilebrowserPublic.php:306
 msgid "No recent files"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:126
-#: public/LinkNacionalFilebrowserPublic.php:305
+#: admin/LinkNacionalFilebrowserAdmin.php:131
+#: public/LinkNacionalFilebrowserPublic.php:307
 msgid "Trash is empty"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:127
+#: admin/LinkNacionalFilebrowserAdmin.php:132
 msgid "Move to trash"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:128
+#: admin/LinkNacionalFilebrowserAdmin.php:133
 msgid "Restore"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:129
+#: admin/LinkNacionalFilebrowserAdmin.php:134
 msgid "Delete permanently"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:130
-#: admin/LinkNacionalFilebrowserAdmin.php:613
+#: admin/LinkNacionalFilebrowserAdmin.php:135
+#: admin/LinkNacionalFilebrowserAdmin.php:622
 msgid "Moved to trash"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:131
+#: admin/LinkNacionalFilebrowserAdmin.php:136
 msgid "Restored"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:132
+#: admin/LinkNacionalFilebrowserAdmin.php:137
 msgid "Deleted permanently"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:133
-#: admin/LinkNacionalFilebrowserAdmin.php:474
+#: admin/LinkNacionalFilebrowserAdmin.php:138
+#: admin/LinkNacionalFilebrowserAdmin.php:482
 msgid "Added to favorites"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:134
-#: admin/LinkNacionalFilebrowserAdmin.php:475
+#: admin/LinkNacionalFilebrowserAdmin.php:139
+#: admin/LinkNacionalFilebrowserAdmin.php:483
 msgid "Removed from favorites"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:135
+#: admin/LinkNacionalFilebrowserAdmin.php:140
 msgid "Add to favorites"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:136
+#: admin/LinkNacionalFilebrowserAdmin.php:141
 msgid "Remove from favorites"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:137
+#: admin/LinkNacionalFilebrowserAdmin.php:142
 msgid "Copy to…"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:138
+#: admin/LinkNacionalFilebrowserAdmin.php:143
 msgid "Copied"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:139
+#: admin/LinkNacionalFilebrowserAdmin.php:144
 msgid "Could not copy the item"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:140
+#. translators: %s: item name
+#: admin/LinkNacionalFilebrowserAdmin.php:146
 #, php-format
 msgid "“%s” will be moved to the trash."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:142
-#: public/LinkNacionalFilebrowserPublic.php:240
-#: public/LinkNacionalFilebrowserPublic.php:306
+#: admin/LinkNacionalFilebrowserAdmin.php:149
+#: public/LinkNacionalFilebrowserPublic.php:242
+#: public/LinkNacionalFilebrowserPublic.php:308
 msgid "Image"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:143
-#: public/LinkNacionalFilebrowserPublic.php:241
-#: public/LinkNacionalFilebrowserPublic.php:307
+#: admin/LinkNacionalFilebrowserAdmin.php:150
+#: public/LinkNacionalFilebrowserPublic.php:243
+#: public/LinkNacionalFilebrowserPublic.php:309
 msgid "PDF"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:144
-#: public/LinkNacionalFilebrowserPublic.php:308
+#: admin/LinkNacionalFilebrowserAdmin.php:151
+#: public/LinkNacionalFilebrowserPublic.php:310
 msgid "Document"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:145
-#: public/LinkNacionalFilebrowserPublic.php:309
+#: admin/LinkNacionalFilebrowserAdmin.php:152
+#: public/LinkNacionalFilebrowserPublic.php:311
 msgid "Spreadsheet"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:146
-#: public/LinkNacionalFilebrowserPublic.php:310
+#: admin/LinkNacionalFilebrowserAdmin.php:153
+#: public/LinkNacionalFilebrowserPublic.php:312
 msgid "Presentation"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:147
-#: public/LinkNacionalFilebrowserPublic.php:311
+#: admin/LinkNacionalFilebrowserAdmin.php:154
+#: public/LinkNacionalFilebrowserPublic.php:313
 msgid "Text"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:148
-#: public/LinkNacionalFilebrowserPublic.php:312
+#: admin/LinkNacionalFilebrowserAdmin.php:155
+#: public/LinkNacionalFilebrowserPublic.php:314
 msgid "Audio"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:149
-#: public/LinkNacionalFilebrowserPublic.php:313
+#: admin/LinkNacionalFilebrowserAdmin.php:156
+#: public/LinkNacionalFilebrowserPublic.php:315
 msgid "Video"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:150
-#: public/LinkNacionalFilebrowserPublic.php:314
+#: admin/LinkNacionalFilebrowserAdmin.php:157
+#: public/LinkNacionalFilebrowserPublic.php:316
 msgid "Archive"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:151
-#: public/LinkNacionalFilebrowserPublic.php:242
-#: public/LinkNacionalFilebrowserPublic.php:315
+#: admin/LinkNacionalFilebrowserAdmin.php:158
+#: public/LinkNacionalFilebrowserPublic.php:244
+#: public/LinkNacionalFilebrowserPublic.php:317
 msgid "File"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:152
+#: admin/LinkNacionalFilebrowserAdmin.php:159
 #: admin/partials/linknacional-filebrowser-admin-display.php:114
-#: public/LinkNacionalFilebrowserPublic.php:316
-#: public/LinkNacionalFilebrowserPublic.php:404
+#: public/LinkNacionalFilebrowserPublic.php:318
+#: public/LinkNacionalFilebrowserPublic.php:407
 msgid "Copy for AI"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:153
-#: public/LinkNacionalFilebrowserPublic.php:317
+#: admin/LinkNacionalFilebrowserAdmin.php:160
+#: public/LinkNacionalFilebrowserPublic.php:319
 msgid "Copied for AI"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:154
-#: public/LinkNacionalFilebrowserPublic.php:318
+#: admin/LinkNacionalFilebrowserAdmin.php:161
+#: public/LinkNacionalFilebrowserPublic.php:320
 msgid "Nothing to copy"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:155
-#: admin/LinkNacionalFilebrowserAdmin.php:174
-#: admin/LinkNacionalFilebrowserAdmin.php:175
-#: public/LinkNacionalFilebrowserPublic.php:319
+#: admin/LinkNacionalFilebrowserAdmin.php:162
+#: admin/LinkNacionalFilebrowserAdmin.php:181
+#: admin/LinkNacionalFilebrowserAdmin.php:182
+#: public/LinkNacionalFilebrowserPublic.php:321
 msgid "File Browser"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:156
-#: public/LinkNacionalFilebrowserPublic.php:320
+#: admin/LinkNacionalFilebrowserAdmin.php:163
+#: public/LinkNacionalFilebrowserPublic.php:322
 msgid "URL"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:157
-#: admin/partials/linknacional-filebrowser-admin-display.php:215
-#: public/LinkNacionalFilebrowserPublic.php:321
+#: admin/LinkNacionalFilebrowserAdmin.php:164
+#: admin/partials/linknacional-filebrowser-admin-display.php:220
+#: public/LinkNacionalFilebrowserPublic.php:323
 msgid "Description"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:158
+#: admin/LinkNacionalFilebrowserAdmin.php:165
 msgid "Restrict download"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:159
+#: admin/LinkNacionalFilebrowserAdmin.php:166
 msgid "Allow download"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:160
-#: admin/LinkNacionalFilebrowserAdmin.php:504
+#: admin/LinkNacionalFilebrowserAdmin.php:167
+#: admin/LinkNacionalFilebrowserAdmin.php:513
 #: public/LinkNacionalFilebrowserPublic.php:52
 #: public/LinkNacionalFilebrowserPublic.php:114
-#: public/LinkNacionalFilebrowserPublic.php:232
-#: public/LinkNacionalFilebrowserPublic.php:274
+#: public/LinkNacionalFilebrowserPublic.php:234
+#: public/LinkNacionalFilebrowserPublic.php:276
 msgid "Download restricted"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:161
-#: admin/LinkNacionalFilebrowserAdmin.php:503
+#: admin/LinkNacionalFilebrowserAdmin.php:168
+#: admin/LinkNacionalFilebrowserAdmin.php:512
 msgid "Download allowed"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:162
+#: admin/LinkNacionalFilebrowserAdmin.php:169
 #: public/LinkNacionalFilebrowserPublic.php:89
 #: public/LinkNacionalFilebrowserPublic.php:97
 #: public/LinkNacionalFilebrowserPublic.php:107
-#: public/LinkNacionalFilebrowserPublic.php:233
-#: public/LinkNacionalFilebrowserPublic.php:275
+#: public/LinkNacionalFilebrowserPublic.php:235
+#: public/LinkNacionalFilebrowserPublic.php:277
 msgid "Preview unavailable"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:163
+#: admin/LinkNacionalFilebrowserAdmin.php:170
 #: admin/partials/linknacional-filebrowser-admin-display.php:117
-#: public/LinkNacionalFilebrowserPublic.php:234
-#: public/LinkNacionalFilebrowserPublic.php:278
-#: public/LinkNacionalFilebrowserPublic.php:407
+#: public/LinkNacionalFilebrowserPublic.php:236
+#: public/LinkNacionalFilebrowserPublic.php:280
+#: public/LinkNacionalFilebrowserPublic.php:410
 msgid "View"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:164
-#: public/LinkNacionalFilebrowserPublic.php:235
-#: public/LinkNacionalFilebrowserPublic.php:279
+#: admin/LinkNacionalFilebrowserAdmin.php:171
+#: public/LinkNacionalFilebrowserPublic.php:237
+#: public/LinkNacionalFilebrowserPublic.php:281
 msgid "Zoom in"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:165
-#: public/LinkNacionalFilebrowserPublic.php:236
-#: public/LinkNacionalFilebrowserPublic.php:280
+#: admin/LinkNacionalFilebrowserAdmin.php:172
+#: public/LinkNacionalFilebrowserPublic.php:238
+#: public/LinkNacionalFilebrowserPublic.php:282
 msgid "Zoom out"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:166
-#: public/LinkNacionalFilebrowserPublic.php:237
-#: public/LinkNacionalFilebrowserPublic.php:281
+#: admin/LinkNacionalFilebrowserAdmin.php:173
+#: public/LinkNacionalFilebrowserPublic.php:239
+#: public/LinkNacionalFilebrowserPublic.php:283
 msgid "Fit to screen"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:167
-#: public/LinkNacionalFilebrowserPublic.php:238
-#: public/LinkNacionalFilebrowserPublic.php:276
+#: admin/LinkNacionalFilebrowserAdmin.php:174
+#: public/LinkNacionalFilebrowserPublic.php:240
+#: public/LinkNacionalFilebrowserPublic.php:278
 msgid "Previous page"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:168
-#: public/LinkNacionalFilebrowserPublic.php:239
-#: public/LinkNacionalFilebrowserPublic.php:277
+#: admin/LinkNacionalFilebrowserAdmin.php:175
+#: public/LinkNacionalFilebrowserPublic.php:241
+#: public/LinkNacionalFilebrowserPublic.php:279
 msgid "Next page"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:191
+#: admin/LinkNacionalFilebrowserAdmin.php:198
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:206
+#: admin/LinkNacionalFilebrowserAdmin.php:213
 msgid "File Browser Manager"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:251
+#: admin/LinkNacionalFilebrowserAdmin.php:258
 #: public/LinkNacionalFilebrowserPublic.php:22
 msgid "Invalid request method."
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:254
-#: admin/LinkNacionalFilebrowserAdmin.php:269
-#: admin/LinkNacionalFilebrowserAdmin.php:303
-#: admin/LinkNacionalFilebrowserAdmin.php:418
-#: admin/LinkNacionalFilebrowserAdmin.php:429
-#: admin/LinkNacionalFilebrowserAdmin.php:455
-#: admin/LinkNacionalFilebrowserAdmin.php:486
-#: admin/LinkNacionalFilebrowserAdmin.php:516
-#: admin/LinkNacionalFilebrowserAdmin.php:564
-#: admin/LinkNacionalFilebrowserAdmin.php:598
-#: admin/LinkNacionalFilebrowserAdmin.php:622
-#: admin/LinkNacionalFilebrowserAdmin.php:655
-#: admin/LinkNacionalFilebrowserAdmin.php:678
-#: admin/LinkNacionalFilebrowserAdmin.php:700
-#: admin/LinkNacionalFilebrowserAdmin.php:868
-#: admin/LinkNacionalFilebrowserAdmin.php:880
-#: admin/LinkNacionalFilebrowserAdmin.php:1007
-#: admin/LinkNacionalFilebrowserAdmin.php:1036
-#: admin/LinkNacionalFilebrowserAdmin.php:1075
-#: admin/LinkNacionalFilebrowserAdmin.php:1113
-#: admin/LinkNacionalFilebrowserAdmin.php:1315
-#: admin/LinkNacionalFilebrowserAdmin.php:1328
-#: admin/LinkNacionalFilebrowserAdmin.php:1370
+#: admin/LinkNacionalFilebrowserAdmin.php:261
+#: admin/LinkNacionalFilebrowserAdmin.php:276
+#: admin/LinkNacionalFilebrowserAdmin.php:310
+#: admin/LinkNacionalFilebrowserAdmin.php:426
+#: admin/LinkNacionalFilebrowserAdmin.php:437
+#: admin/LinkNacionalFilebrowserAdmin.php:464
+#: admin/LinkNacionalFilebrowserAdmin.php:494
+#: admin/LinkNacionalFilebrowserAdmin.php:525
+#: admin/LinkNacionalFilebrowserAdmin.php:573
+#: admin/LinkNacionalFilebrowserAdmin.php:607
+#: admin/LinkNacionalFilebrowserAdmin.php:631
+#: admin/LinkNacionalFilebrowserAdmin.php:666
+#: admin/LinkNacionalFilebrowserAdmin.php:689
+#: admin/LinkNacionalFilebrowserAdmin.php:711
+#: admin/LinkNacionalFilebrowserAdmin.php:883
+#: admin/LinkNacionalFilebrowserAdmin.php:895
+#: admin/LinkNacionalFilebrowserAdmin.php:1024
+#: admin/LinkNacionalFilebrowserAdmin.php:1053
+#: admin/LinkNacionalFilebrowserAdmin.php:1092
+#: admin/LinkNacionalFilebrowserAdmin.php:1131
+#: admin/LinkNacionalFilebrowserAdmin.php:1344
+#: admin/LinkNacionalFilebrowserAdmin.php:1357
+#: admin/LinkNacionalFilebrowserAdmin.php:1399
 msgid "Insufficient permissions"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:260
+#: admin/LinkNacionalFilebrowserAdmin.php:267
 #: public/LinkNacionalFilebrowserPublic.php:28
 msgid "Action name required"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:274
+#: admin/LinkNacionalFilebrowserAdmin.php:281
 msgid "Folder name is required"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:278
+#: admin/LinkNacionalFilebrowserAdmin.php:285
 msgid "A folder with this name already exists in this location"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:287
+#: admin/LinkNacionalFilebrowserAdmin.php:294
 msgid "Failed to create folder"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:307
+#: admin/LinkNacionalFilebrowserAdmin.php:314
 msgid "No files uploaded"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:406
+#: admin/LinkNacionalFilebrowserAdmin.php:414
 msgid "Failed to upload files"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:409
+#: admin/LinkNacionalFilebrowserAdmin.php:417
 msgid "Files uploaded successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:423
+#: admin/LinkNacionalFilebrowserAdmin.php:431
 msgid "Folder deleted successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:442
+#: admin/LinkNacionalFilebrowserAdmin.php:451
 msgid "File deleted successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:460
-#: admin/LinkNacionalFilebrowserAdmin.php:490
-#: admin/LinkNacionalFilebrowserAdmin.php:706
+#: admin/LinkNacionalFilebrowserAdmin.php:469
+#: admin/LinkNacionalFilebrowserAdmin.php:498
+#: admin/LinkNacionalFilebrowserAdmin.php:717
 msgid "Invalid item"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:467
-#: admin/LinkNacionalFilebrowserAdmin.php:496
+#: admin/LinkNacionalFilebrowserAdmin.php:475
+#: admin/LinkNacionalFilebrowserAdmin.php:505
 msgid "Item not found"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:529
-#: public/LinkNacionalFilebrowserPublic.php:826
+#: admin/LinkNacionalFilebrowserAdmin.php:538
+#: public/LinkNacionalFilebrowserPublic.php:835
 msgid "No files selected"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:549
-#: public/LinkNacionalFilebrowserPublic.php:846
+#: admin/LinkNacionalFilebrowserAdmin.php:558
+#: public/LinkNacionalFilebrowserPublic.php:857
 msgid "Could not create the link"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:602
-#: admin/LinkNacionalFilebrowserAdmin.php:626
-#: admin/LinkNacionalFilebrowserAdmin.php:659
+#: admin/LinkNacionalFilebrowserAdmin.php:611
+#: admin/LinkNacionalFilebrowserAdmin.php:635
+#: admin/LinkNacionalFilebrowserAdmin.php:670
 msgid "No items provided"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:646
+#: admin/LinkNacionalFilebrowserAdmin.php:657
 msgid "Items restored"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:669
+#: admin/LinkNacionalFilebrowserAdmin.php:680
 msgid "Items permanently deleted"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:691
+#: admin/LinkNacionalFilebrowserAdmin.php:702
 msgid "Trash emptied"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:709
-#: admin/LinkNacionalFilebrowserAdmin.php:1090
-#: admin/LinkNacionalFilebrowserAdmin.php:1135
+#: admin/LinkNacionalFilebrowserAdmin.php:720
+#: admin/LinkNacionalFilebrowserAdmin.php:1108
+#: admin/LinkNacionalFilebrowserAdmin.php:1154
 msgid "Destination folder not found"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:713
+#: admin/LinkNacionalFilebrowserAdmin.php:724
 msgid "A folder cannot be copied into itself or its subfolders"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:719
+#: admin/LinkNacionalFilebrowserAdmin.php:730
 msgid "Copied successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1012
+#: admin/LinkNacionalFilebrowserAdmin.php:1029
 msgid "Folder name cannot be empty"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1019
-#: admin/LinkNacionalFilebrowserAdmin.php:1119
-#: admin/LinkNacionalFilebrowserAdmin.php:1125
+#: admin/LinkNacionalFilebrowserAdmin.php:1036
+#: admin/LinkNacionalFilebrowserAdmin.php:1137
+#: admin/LinkNacionalFilebrowserAdmin.php:1144
 msgid "Folder not found"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1022
+#: admin/LinkNacionalFilebrowserAdmin.php:1039
 msgid "A folder with this name already exists"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1027
+#: admin/LinkNacionalFilebrowserAdmin.php:1044
 msgid "Folder name updated successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1029
+#: admin/LinkNacionalFilebrowserAdmin.php:1046
 msgid "Error updating folder name"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1041
+#: admin/LinkNacionalFilebrowserAdmin.php:1058
 msgid "File name cannot be empty"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1047
-#: admin/LinkNacionalFilebrowserAdmin.php:1084
+#: admin/LinkNacionalFilebrowserAdmin.php:1064
+#: admin/LinkNacionalFilebrowserAdmin.php:1102
 #: public/LinkNacionalFilebrowserPublic.php:60
 #: public/LinkNacionalFilebrowserPublic.php:65
-#: public/LinkNacionalFilebrowserPublic.php:196
-#: public/LinkNacionalFilebrowserPublic.php:201
+#: public/LinkNacionalFilebrowserPublic.php:198
+#: public/LinkNacionalFilebrowserPublic.php:203
 msgid "File not found"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1052
+#: admin/LinkNacionalFilebrowserAdmin.php:1069
 msgid "A file with this name already exists"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1058
+#: admin/LinkNacionalFilebrowserAdmin.php:1075
 msgid "Cannot change the file extension"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1063
+#: admin/LinkNacionalFilebrowserAdmin.php:1080
 msgid "File name updated successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1065
+#: admin/LinkNacionalFilebrowserAdmin.php:1082
 msgid "Error updating file name"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1087
+#: admin/LinkNacionalFilebrowserAdmin.php:1105
 msgid "File is already in this folder"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1102
+#: admin/LinkNacionalFilebrowserAdmin.php:1120
 msgid "Error moving the file"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1104
+#: admin/LinkNacionalFilebrowserAdmin.php:1122
 msgid "File moved successfully"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1128
+#: admin/LinkNacionalFilebrowserAdmin.php:1147
 msgid "Folder is already in this location"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1131
+#: admin/LinkNacionalFilebrowserAdmin.php:1150
 msgid "A folder cannot be moved into itself"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1138
+#: admin/LinkNacionalFilebrowserAdmin.php:1157
 msgid "A folder cannot be moved into one of its own subfolders"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1151
+#: admin/LinkNacionalFilebrowserAdmin.php:1170
 msgid "Error moving the folder"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:1154
+#: admin/LinkNacionalFilebrowserAdmin.php:1173
 msgid "Folder moved successfully"
 msgstr ""
 
 #. translators: 1: folders count, 2: files count
-#: admin/LinkNacionalFilebrowserAdmin.php:1498
+#: admin/LinkNacionalFilebrowserAdmin.php:1527
 #, php-format
 msgid "Migration complete: %1$d folders and %2$d files migrated."
 msgstr ""
@@ -924,12 +929,12 @@ msgid "We detected data from a previous version. Migrate your folders, files, an
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:64
-#: public/LinkNacionalFilebrowserPublic.php:358
+#: public/LinkNacionalFilebrowserPublic.php:361
 msgid "Collections"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:88
-#: public/LinkNacionalFilebrowserPublic.php:381
+#: public/LinkNacionalFilebrowserPublic.php:384
 msgid "Toggle folder panel"
 msgstr ""
 
@@ -946,42 +951,42 @@ msgid "Clear filter"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:105
-#: public/LinkNacionalFilebrowserPublic.php:395
+#: public/LinkNacionalFilebrowserPublic.php:398
 msgid "Sort by"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:107
-#: public/LinkNacionalFilebrowserPublic.php:397
+#: public/LinkNacionalFilebrowserPublic.php:400
 msgid "Name (A–Z)"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:108
-#: public/LinkNacionalFilebrowserPublic.php:398
+#: public/LinkNacionalFilebrowserPublic.php:401
 msgid "Name (Z–A)"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:109
-#: public/LinkNacionalFilebrowserPublic.php:399
+#: public/LinkNacionalFilebrowserPublic.php:402
 msgid "Newest first"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:110
-#: public/LinkNacionalFilebrowserPublic.php:400
+#: public/LinkNacionalFilebrowserPublic.php:403
 msgid "Oldest first"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:111
-#: public/LinkNacionalFilebrowserPublic.php:401
+#: public/LinkNacionalFilebrowserPublic.php:404
 msgid "Largest first"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:118
-#: public/LinkNacionalFilebrowserPublic.php:408
+#: public/LinkNacionalFilebrowserPublic.php:411
 msgid "Grid view"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:119
-#: public/LinkNacionalFilebrowserPublic.php:409
+#: public/LinkNacionalFilebrowserPublic.php:412
 msgid "List view"
 msgstr ""
 
@@ -1017,131 +1022,245 @@ msgstr ""
 msgid "The browser displays every folder and file you create here. Visitors can browse and download files — read-only."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:209
+#. translators: %s: maximum upload size (e.g. 8 MB)
+#: admin/partials/linknacional-filebrowser-admin-display.php:212
 #, php-format
 msgid "Maximum upload size: %s"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:213
+#: admin/partials/linknacional-filebrowser-admin-display.php:218
 msgid "Shortcode attributes"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:215
+#: admin/partials/linknacional-filebrowser-admin-display.php:220
 msgid "Attribute"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:215
+#: admin/partials/linknacional-filebrowser-admin-display.php:220
 msgid "Default"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:217
+#: admin/partials/linknacional-filebrowser-admin-display.php:222
 msgid "Folder to open on load."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:218
+#: admin/partials/linknacional-filebrowser-admin-display.php:223
 msgid "Folder id, name, or path used as the tree root (e.g. root=\"Projects\"). Everything outside it is hidden."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:219
+#: admin/partials/linknacional-filebrowser-admin-display.php:224
 msgid "Comma-separated folder names to hide (case-insensitive), e.g. exclude=\"Drafts,Archive\"."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:220
+#: admin/partials/linknacional-filebrowser-admin-display.php:225
 msgid "Show the search box."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:221
+#: admin/partials/linknacional-filebrowser-admin-display.php:226
 msgid "Show the breadcrumb trail."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:222
+#: admin/partials/linknacional-filebrowser-admin-display.php:227
 msgid "Show the folder sidebar."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:223
+#: admin/partials/linknacional-filebrowser-admin-display.php:228
 msgid "grid or list."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:229
+#: admin/partials/linknacional-filebrowser-admin-display.php:234
 msgid "Tips"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:231
+#: admin/partials/linknacional-filebrowser-admin-display.php:236
 msgid "Drag & drop several files onto the upload area to upload them at once."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:232
+#: admin/partials/linknacional-filebrowser-admin-display.php:237
 msgid "Drag a file or folder onto another folder to move it."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:233
+#: admin/partials/linknacional-filebrowser-admin-display.php:238
 msgid "Use the ⋯ menu on each item to open, download, rename, copy the link, or delete."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:234
+#: admin/partials/linknacional-filebrowser-admin-display.php:239
 msgid "Tick the checkboxes to run bulk actions."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:247
+#: admin/partials/linknacional-filebrowser-admin-display.php:252
 msgid "Create New Folder"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:286
+#: admin/partials/linknacional-filebrowser-admin-display.php:291
 msgid "Destination folder"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:290
+#: admin/partials/linknacional-filebrowser-admin-display.php:295
 msgid "Move"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:189
+#: public/LinkNacionalFilebrowserPublic.php:191
 msgid "This link is invalid or has expired."
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:261
+#: public/LinkNacionalFilebrowserPublic.php:263
 msgid "Searching…"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:263
+#: public/LinkNacionalFilebrowserPublic.php:265
 msgid "Error performing search"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:264
+#: public/LinkNacionalFilebrowserPublic.php:266
 msgid "Error loading folders"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:266
+#: public/LinkNacionalFilebrowserPublic.php:268
 msgid "No files or folders found in this location."
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:267
+#: public/LinkNacionalFilebrowserPublic.php:269
 msgid "No results found"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:268
+#: public/LinkNacionalFilebrowserPublic.php:270
 msgid "Try adjusting your search terms."
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:269
+#: public/LinkNacionalFilebrowserPublic.php:271
 msgid "Results for"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:270
+#: public/LinkNacionalFilebrowserPublic.php:272
 msgid "Found"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:374
+#: public/LinkNacionalFilebrowserPublic.php:377
 msgid "Loading folders…"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:389
+#: public/LinkNacionalFilebrowserPublic.php:392
 msgid "Search files and folders…"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:390
+#: public/LinkNacionalFilebrowserPublic.php:393
 msgid "Clear search"
 msgstr ""
 
-#: public/LinkNacionalFilebrowserPublic.php:559
+#: public/LinkNacionalFilebrowserPublic.php:563
 msgid "Search term is required"
+msgstr ""
+
+#: includes/block/editor.js:23
+msgid "Layout:"
+msgstr ""
+
+#: includes/block/editor.js:25
+#: includes/block/editor.js:63
+msgid "List"
+msgstr ""
+
+#: includes/block/editor.js:26
+#: includes/block/editor.js:62
+msgid "Grid"
+msgstr ""
+
+#: includes/block/editor.js:29
+msgid "Start folder:"
+msgstr ""
+
+#: includes/block/editor.js:32
+msgid "Hide folders:"
+msgstr ""
+
+#: includes/block/editor.js:35
+msgid "Folder ID:"
+msgstr ""
+
+#: includes/block/editor.js:57
+msgid "Document Library settings"
+msgstr ""
+
+#: includes/block/editor.js:59
+msgid "Layout"
+msgstr ""
+
+#: includes/block/editor.js:70
+msgid "Show search"
+msgstr ""
+
+#: includes/block/editor.js:77
+msgid "Show breadcrumb"
+msgstr ""
+
+#: includes/block/editor.js:84
+msgid "Show folder tree"
+msgstr ""
+
+#: includes/block/editor.js:91
+msgid "Start folder (name or path)"
+msgstr ""
+
+#: includes/block/editor.js:92
+msgid "Leave empty to start at the top-level Home."
+msgstr ""
+
+#: includes/block/editor.js:99
+msgid "Hide folders (comma-separated)"
+msgstr ""
+
+#: includes/block/editor.js:100
+msgid "Folder names or paths hidden from the library."
+msgstr ""
+
+#: includes/block/editor.js:107
+msgid "Folder ID"
+msgstr ""
+
+#: includes/block/editor.js:108
+msgid "Numeric folder ID; overrides the start folder when set."
+msgstr ""
+
+#: includes/block/editor.js:135
+msgid "Document Library"
+msgstr ""
+
+#: includes/block/editor.js:140
+msgid "The document library renders on the frontend with folders, search and the fullscreen viewer."
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block title"
+msgid "Document Library"
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block description"
+msgid "Display the document library: nested folders, files, search and fullscreen viewer."
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block keyword"
+msgid "document"
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block keyword"
+msgid "library"
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block keyword"
+msgid "file"
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block keyword"
+msgid "browser"
+msgstr ""
+
+#: includes/block/block.json
+msgctxt "block keyword"
+msgid "folders"
 msgstr ""

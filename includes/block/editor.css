@@ -1,0 +1,44 @@
+.lnfb-block-editor .lnfb-block-editor-card {
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.lnfb-block-editor .lnfb-block-editor-icon {
+	flex: 0 0 auto;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 6px;
+	background: #fff;
+	color: #2271b1;
+}
+
+.lnfb-block-editor .lnfb-block-editor-icon .dashicons {
+	font-size: 24px;
+	width: 24px;
+	height: 24px;
+}
+
+.lnfb-block-editor .lnfb-block-editor-body {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.lnfb-block-editor .lnfb-block-editor-body p {
+	margin: 4px 0 8px;
+	color: #50575e;
+}
+
+.lnfb-block-editor .lnfb-block-editor-summary {
+	margin: 0;
+	padding-left: 18px;
+	color: #3c434a;
+	list-style: disc;
+}

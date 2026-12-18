@@ -74,6 +74,9 @@ class LinkNacionalFilebrowser {
 		$plugin_public = new LinkNacionalFilebrowserPublic( $this->get_plugin_name(), $this->get_version() );
 
 		$this->loader->add_action( 'init', $plugin_public, 'register_shortcode' );
+
+		$plugin_blocks = new LinkNacionalFilebrowserBlocks( $plugin_public );
+		$this->loader->add_action( 'init', $plugin_blocks, 'register_blocks' );
 		$this->loader->add_action( 'wp_ajax_linknacional_frontend_get_contents', $plugin_public, 'get_folder_contents_frontend' );
 		$this->loader->add_action( 'wp_ajax_nopriv_linknacional_frontend_get_contents', $plugin_public, 'get_folder_contents_frontend' );
 		$this->loader->add_action( 'wp_ajax_linknacional_frontend_get_all_folders', $plugin_public, 'get_all_folders_frontend' );

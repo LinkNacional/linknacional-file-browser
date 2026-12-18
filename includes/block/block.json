@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "linknacional/file-browser",
+	"title": "Document Library",
+	"category": "media",
+	"icon": "media-document",
+	"description": "Display the document library: nested folders, files, search and fullscreen viewer.",
+	"keywords": [ "document", "library", "file", "browser", "folders" ],
+	"textdomain": "linknacional-file-browser",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"folderId": { "type": "integer", "default": 0 },
+		"root": { "type": "string", "default": "" },
+		"exclude": { "type": "string", "default": "" },
+		"showSearch": { "type": "boolean", "default": true },
+		"showBreadcrumb": { "type": "boolean", "default": true },
+		"showFolderTree": { "type": "boolean", "default": true },
+		"layout": { "type": "string", "default": "grid" }
+	},
+	"editorScript": "file:./editor.js",
+	"editorStyle": "file:./editor.css"
+}
