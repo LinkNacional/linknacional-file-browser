@@ -81,6 +81,32 @@ class GutenbergBlockTest extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'linknacional_public_ajax', (string) $data, 'O JS público precisa do localize no editor.' );
 	}
 
+
+	public function test_editor_loading_reuses_the_library_loading_state() {
+		$script = file_get_contents( dirname( __DIR__ ) . '/includes/block/editor.js' );
+
+		$this->assertStringContainsString( 'lnfb-loading', $script, 'O placeholder deve usar o loading padrão da biblioteca.' );
+		$this->assertStringNotContainsString( 'lnfb-block-editor-summary', $script, 'O placeholder não deve exibir o card de resumo antes do preview.' );
+		$this->assertStringContainsString( 'Loading the document library preview', $script, 'A mensagem de carregamento do preview deve permanecer.' );
+	}
+
+	public function test_editor_loading_styles_cover_initial_and_update_states() {
+		$css = file_get_contents( dirname( __DIR__ ) . '/includes/block/editor.css' );
+
+		$this->assertStringContainsString( '.lnfb-editor-loading-box', $css, 'O estado inicial precisa de uma caixa de loading.' );
+		$this->assertStringContainsString( '.lnfb-editor-loading-veil', $css, 'A troca de configuração precisa de um véu de loading sobre o preview anterior.' );
+	}
+
+
+	public function test_editor_script_translations_point_to_the_plugin_languages() {
+		$registered = WP_Block_Type_Registry::get_instance()->get_registered( self::BLOCK_NAME );
+		$handle     = $registered->editor_script_handles[0];
+
+		$script = wp_scripts()->registered[ $handle ];
+		$this->assertSame( 'linknacional-file-browser', $script->textdomain, 'O script do editor deve usar o text domain do plugin.' );
+		$this->assertStringContainsString( 'languages', (string) $script->translations_path, 'As traduções devem apontar para a pasta languages do plugin.' );
+	}
+
 	/**
 	 * Remove espaços entre tags para comparar só a estrutura.
 	 *

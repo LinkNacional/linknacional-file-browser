@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Link Nacional File Browser 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-"
 "browser\n"
-"POT-Creation-Date: 2026-12-18T16:34:08+00:00\n"
+"POT-Creation-Date: 2026-12-18T17:53:56+00:00\n"
 "PO-Revision-Date: 2026-09-30T16:51:50+00:00\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1183,79 +1183,59 @@ msgstr "Limpar pesquisa"
 msgid "Search term is required"
 msgstr "O termo de pesquisa é obrigatório"
 
-#: includes/block/editor.js:23
-msgid "Layout:"
-msgstr "Layout:"
-
-#: includes/block/editor.js:25 includes/block/editor.js:83
-msgid "List"
-msgstr "Lista"
-
-#: includes/block/editor.js:26 includes/block/editor.js:82
-msgid "Grid"
-msgstr "Grade"
-
-#: includes/block/editor.js:29
-msgid "Start folder:"
-msgstr "Pasta inicial:"
-
-#: includes/block/editor.js:32
-msgid "Hide folders:"
-msgstr "Ocultar pastas:"
-
-#: includes/block/editor.js:35
-msgid "Folder ID:"
-msgstr "ID da pasta:"
-
-#: includes/block/editor.js:56
-msgid "Document Library"
-msgstr "Biblioteca de Documentos"
-
-#: includes/block/editor.js:60
+#: includes/block/editor.js:25
 msgid "Loading the document library preview…"
 msgstr "Carregando a prévia da biblioteca de documentos…"
 
-#: includes/block/editor.js:77
+#: includes/block/editor.js:56
 msgid "Document Library settings"
 msgstr "Configurações do bloco Document Library"
 
-#: includes/block/editor.js:79
+#: includes/block/editor.js:58
 msgid "Layout"
 msgstr "Layout"
 
-#: includes/block/editor.js:90
+#: includes/block/editor.js:61
+msgid "Grid"
+msgstr "Grade"
+
+#: includes/block/editor.js:62
+msgid "List"
+msgstr "Lista"
+
+#: includes/block/editor.js:69
 msgid "Show search"
 msgstr "Mostrar pesquisa"
 
-#: includes/block/editor.js:97
+#: includes/block/editor.js:76
 msgid "Show breadcrumb"
 msgstr "Mostrar trilha de navegação"
 
-#: includes/block/editor.js:104
+#: includes/block/editor.js:83
 msgid "Show folder tree"
 msgstr "Mostrar árvore de pastas"
 
-#: includes/block/editor.js:111
+#: includes/block/editor.js:90
 msgid "Start folder (name or path)"
 msgstr "Pasta inicial (nome ou caminho)"
 
-#: includes/block/editor.js:112
+#: includes/block/editor.js:91
 msgid "Leave empty to start at the top-level Home."
 msgstr "Deixe vazio para começar na pasta raiz (Início)."
 
-#: includes/block/editor.js:119
+#: includes/block/editor.js:98
 msgid "Hide folders (comma-separated)"
 msgstr "Ocultar pastas (separadas por vírgula)"
 
-#: includes/block/editor.js:120
+#: includes/block/editor.js:99
 msgid "Folder names or paths hidden from the library."
 msgstr "Nomes ou caminhos de pastas ocultas na biblioteca."
 
-#: includes/block/editor.js:127
+#: includes/block/editor.js:106
 msgid "Folder ID"
 msgstr "ID da pasta"
 
-#: includes/block/editor.js:128
+#: includes/block/editor.js:107
 msgid "Numeric folder ID; overrides the start folder when set."
 msgstr "ID numérico da pasta; substitui a pasta inicial quando definido."
 
@@ -1297,6 +1277,21 @@ msgstr "navegador"
 msgctxt "block keyword"
 msgid "folders"
 msgstr "pastas"
+
+#~ msgid "Layout:"
+#~ msgstr "Layout:"
+
+#~ msgid "Start folder:"
+#~ msgstr "Pasta inicial:"
+
+#~ msgid "Hide folders:"
+#~ msgstr "Ocultar pastas:"
+
+#~ msgid "Folder ID:"
+#~ msgstr "ID da pasta:"
+
+#~ msgid "Document Library"
+#~ msgstr "Biblioteca de Documentos"
 
 #~ msgid ""
 #~ "The document library renders on the frontend with folders, search and the "

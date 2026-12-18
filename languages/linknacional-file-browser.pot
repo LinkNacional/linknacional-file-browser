@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T16:34:08+00:00\n"
+"POT-Creation-Date: 2026-12-18T17:53:56+00:00\n"
 "Project-Id-Version: Document Library – File Browser 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-browser\n"
 "X-Domain: linknacional-file-browser\n"
@@ -1152,81 +1152,59 @@ msgstr ""
 msgid "Search term is required"
 msgstr ""
 
-#: includes/block/editor.js:23
-msgid "Layout:"
-msgstr ""
-
 #: includes/block/editor.js:25
-#: includes/block/editor.js:83
-msgid "List"
-msgstr ""
-
-#: includes/block/editor.js:26
-#: includes/block/editor.js:82
-msgid "Grid"
-msgstr ""
-
-#: includes/block/editor.js:29
-msgid "Start folder:"
-msgstr ""
-
-#: includes/block/editor.js:32
-msgid "Hide folders:"
-msgstr ""
-
-#: includes/block/editor.js:35
-msgid "Folder ID:"
-msgstr ""
-
-#: includes/block/editor.js:56
-msgid "Document Library"
-msgstr ""
-
-#: includes/block/editor.js:60
 msgid "Loading the document library preview…"
 msgstr ""
 
-#: includes/block/editor.js:77
+#: includes/block/editor.js:56
 msgid "Document Library settings"
 msgstr ""
 
-#: includes/block/editor.js:79
+#: includes/block/editor.js:58
 msgid "Layout"
 msgstr ""
 
-#: includes/block/editor.js:90
+#: includes/block/editor.js:61
+msgid "Grid"
+msgstr ""
+
+#: includes/block/editor.js:62
+msgid "List"
+msgstr ""
+
+#: includes/block/editor.js:69
 msgid "Show search"
 msgstr ""
 
-#: includes/block/editor.js:97
+#: includes/block/editor.js:76
 msgid "Show breadcrumb"
 msgstr ""
 
-#: includes/block/editor.js:104
+#: includes/block/editor.js:83
 msgid "Show folder tree"
 msgstr ""
 
-#: includes/block/editor.js:111
+#: includes/block/editor.js:90
 msgid "Start folder (name or path)"
 msgstr ""
 
-#: includes/block/editor.js:112
+#: includes/block/editor.js:91
 msgid "Leave empty to start at the top-level Home."
 msgstr ""
 
-#: includes/block/editor.js:119
+#: includes/block/editor.js:98
 msgid "Hide folders (comma-separated)"
 msgstr ""
 
-#: includes/block/editor.js:120
+#: includes/block/editor.js:99
 msgid "Folder names or paths hidden from the library."
 msgstr ""
 
-#: includes/block/editor.js:127
+#: includes/block/editor.js:106
 msgid "Folder ID"
 msgstr ""
 
-#: includes/block/editor.js:128
+#: includes/block/editor.js:107
 msgid "Numeric folder ID; overrides the start folder when set."
 msgstr ""
 

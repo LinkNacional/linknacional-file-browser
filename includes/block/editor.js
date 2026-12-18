@@ -2,8 +2,9 @@
  * Editor script for the "Document Library" block.
  *
  * The block is dynamic (rendered in PHP by the same renderer used by the
- * `[linkn_filebrowser]` shortcode). The canvas shows a summary of the
- * configured options; the real library renders on the frontend.
+ * `[linkn_filebrowser]` shortcode). The canvas renders the real library
+ * through ServerSideRender, with a loading placeholder while the preview
+ * (or a configuration change) resolves.
  */
 ( function ( blocks, element, blockEditor, components, i18n, ServerSideRender ) {
 	'use strict';
@@ -17,50 +18,29 @@
 	var SelectControl = components.SelectControl;
 	var TextControl = components.TextControl;
 
-	function settingsSummary( attributes ) {
-		var lines = [];
-		lines.push(
-			__( 'Layout:', 'linknacional-file-browser' ) + ' ' +
-			( attributes.layout === 'list'
-				? __( 'List', 'linknacional-file-browser' )
-				: __( 'Grid', 'linknacional-file-browser' ) )
-		);
-		if ( attributes.root ) {
-			lines.push( __( 'Start folder:', 'linknacional-file-browser' ) + ' ' + attributes.root );
-		}
-		if ( attributes.exclude ) {
-			lines.push( __( 'Hide folders:', 'linknacional-file-browser' ) + ' ' + attributes.exclude );
-		}
-		if ( attributes.folderId ) {
-			lines.push( __( 'Folder ID:', 'linknacional-file-browser' ) + ' ' + attributes.folderId );
-		}
-		return lines;
-	}
-
 	function LoadingPlaceholder( props ) {
-		var attributes = props.attributes || {};
-		var summary = settingsSummary( attributes ).map( function ( line, index ) {
-			return el( 'li', { key: index }, line );
-		} );
+		var content = el(
+			'div',
+			{ className: 'lnfb-loading lnfb-editor-loading' },
+			el( 'span', { className: 'lnfb-editor-spinner', 'aria-hidden': 'true' } ),
+			el( 'span', { className: 'lnfb-editor-loading-text' }, __( 'Loading the document library preview…', 'linknacional-file-browser' ) )
+		);
+
+		/* A configuration change re-renders the block: keep the previous
+		   preview visible under a light veil instead of flashing a blank box. */
+		if ( props.children ) {
+			return el(
+				'div',
+				{ className: 'lnfb-editor-loading-veil' },
+				props.children,
+				el( 'div', { className: 'lnfb-editor-loading-overlay' }, content )
+			);
+		}
+
 		return el(
 			'div',
-			{ className: 'lnfb-block-editor-card' },
-			el(
-				'div',
-				{ className: 'lnfb-block-editor-icon' },
-				el( 'span', { className: 'dashicons dashicons-media-document' } )
-			),
-			el(
-				'div',
-				{ className: 'lnfb-block-editor-body' },
-				el( 'strong', null, __( 'Document Library', 'linknacional-file-browser' ) ),
-				el(
-					'p',
-					null,
-					__( 'Loading the document library preview…', 'linknacional-file-browser' )
-				),
-				el( 'ul', { className: 'lnfb-block-editor-summary' }, summary )
-			)
+			{ className: 'lnfb-editor-loading-box' },
+			content
 		);
 	}
 
