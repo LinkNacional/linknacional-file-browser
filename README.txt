@@ -104,13 +104,11 @@ Yes! The plugin is built with responsive design and automatically adapts to tabl
 
 == Screenshots ==
 
-1. Admin interface — Main configuration page with folder tree and file grid
-2. Admin interface — Selecting and managing files in a folder
-3. Frontend — File browser component displayed via shortcode
-4. Frontend — Navigating and previewing files in grid layout
-5. Frontend — File browser in list layout mode
-6. Frontend — Mobile responsive view
-7. Admin interface — How to use the shortcode instructions panel
+1. Frontend — Document library home with folders and search
+2. Frontend — Folder with document and image files
+3. Frontend — File details drawer with quick actions
+4. Frontend — Fullscreen PDF and Office viewer
+5. Admin — File Browser manager with folder tree, upload area and file cards
 
 == Changelog ==
 
