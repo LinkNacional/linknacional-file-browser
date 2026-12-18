@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: linknacional-file-browser.php
-msgid "Link Nacional File Browser"
+msgid "Document Library – File Browser"
 msgstr ""
 
 #. Plugin URI of the plugin
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: linknacional-file-browser.php
-msgid "Create your folder structure and display it on the frontend."
+msgid "Searchable document library with nested folders, PDF and Office viewer, and temporary share links."
 msgstr ""
 
 #. Author of the plugin

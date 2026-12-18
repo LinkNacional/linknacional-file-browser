@@ -1,6 +1,6 @@
-=== Link Nacional File Browser ===
+=== Document Library – File Browser ===
 Contributors: linknacional
-Tags: file manager, documents, upload, folders, download
+Tags: document library, file browser, documents, pdf viewer, folders
 Requires at least: 6.0
 Tested up to: 7.1
 Stable tag: 1.1.1
@@ -8,11 +8,18 @@ Requires PHP: 8.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-A complete file browser plugin with hierarchical folder system and search interface for WordPress.
+Turn WordPress into a searchable document library: nested folders, drag-and-drop uploads, fullscreen PDF and Office viewer, and temporary share links.
 
 == Description ==
 
-Link Nacional File Browser lets you create and manage a complete hierarchical file system within [WordPress](https://www.linknacional.com.br/wordpress/). It provides an admin interface to organize files into folders and a shortcode to display the file browser on the frontend.
+Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress/) site into a searchable document library. Organize PDF, Word, Excel, PowerPoint, OpenDocument and image files into nested folders, upload them with drag and drop, and display the whole library on the frontend with the `[linkn_filebrowser]` shortcode.
+
+**Use it for:**
+
+* Client portals and internal intranets
+* Product manuals, catalogs and press kits
+* Course material and downloadable resources
+* Any site that publishes documents for viewing or download
 
 **Key Features:**
 

@@ -19,8 +19,8 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: linknacional-file-browser.php
-msgid "Link Nacional File Browser"
-msgstr "Link Nacional File Browser"
+msgid "Document Library – File Browser"
+msgstr "Document Library – File Browser"
 
 #. Plugin URI of the plugin
 #: linknacional-file-browser.php
@@ -29,8 +29,8 @@ msgstr "https://www.linknacional.com.br"
 
 #. Description of the plugin
 #: linknacional-file-browser.php
-msgid "Create your folder structure and display it on the frontend."
-msgstr "Crie sua estrutura de pastas e exiba-a no frontend."
+msgid "Searchable document library with nested folders, PDF and Office viewer, and temporary share links."
+msgstr "Biblioteca de documentos pesquisável com pastas aninhadas, visualizador de PDF e Office e links temporários de compartilhamento."
 
 #. Author of the plugin
 #: linknacional-file-browser.php
