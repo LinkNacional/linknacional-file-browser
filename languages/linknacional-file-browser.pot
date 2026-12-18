@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T17:53:56+00:00\n"
+"POT-Creation-Date: 2026-12-18T18:12:40+00:00\n"
 "Project-Id-Version: Document Library – File Browser 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-browser\n"
 "X-Domain: linknacional-file-browser\n"
@@ -151,26 +151,26 @@ msgid "Confirm"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:61
-#: admin/partials/linknacional-filebrowser-admin-display.php:258
-#: admin/partials/linknacional-filebrowser-admin-display.php:278
-#: admin/partials/linknacional-filebrowser-admin-display.php:294
-#: admin/partials/linknacional-filebrowser-admin-display.php:306
+#: admin/partials/linknacional-filebrowser-admin-display.php:269
+#: admin/partials/linknacional-filebrowser-admin-display.php:289
+#: admin/partials/linknacional-filebrowser-admin-display.php:305
+#: admin/partials/linknacional-filebrowser-admin-display.php:317
 msgid "Cancel"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:62
-#: admin/partials/linknacional-filebrowser-admin-display.php:279
+#: admin/partials/linknacional-filebrowser-admin-display.php:290
 msgid "Save"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:63
-#: admin/partials/linknacional-filebrowser-admin-display.php:259
+#: admin/partials/linknacional-filebrowser-admin-display.php:270
 msgid "Create folder"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:64
 #: admin/LinkNacionalFilebrowserAdmin.php:73
-#: admin/partials/linknacional-filebrowser-admin-display.php:269
+#: admin/partials/linknacional-filebrowser-admin-display.php:280
 msgid "Rename"
 msgstr ""
 
@@ -199,7 +199,7 @@ msgid "Copy link"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:70
-#: admin/partials/linknacional-filebrowser-admin-display.php:289
+#: admin/partials/linknacional-filebrowser-admin-display.php:300
 msgid "Move to…"
 msgstr ""
 
@@ -214,7 +214,7 @@ msgid "More actions"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:74
-#: admin/partials/linknacional-filebrowser-admin-display.php:254
+#: admin/partials/linknacional-filebrowser-admin-display.php:265
 msgid "Folder name"
 msgstr ""
 
@@ -311,9 +311,9 @@ msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:99
 #: admin/partials/linknacional-filebrowser-admin-display.php:161
-#: admin/partials/linknacional-filebrowser-admin-display.php:251
-#: admin/partials/linknacional-filebrowser-admin-display.php:268
-#: admin/partials/linknacional-filebrowser-admin-display.php:288
+#: admin/partials/linknacional-filebrowser-admin-display.php:262
+#: admin/partials/linknacional-filebrowser-admin-display.php:279
+#: admin/partials/linknacional-filebrowser-admin-display.php:299
 #: public/LinkNacionalFilebrowserPublic.php:232
 #: public/LinkNacionalFilebrowserPublic.php:293
 msgid "Close"
@@ -378,7 +378,7 @@ msgid "Details"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:114
-#: admin/partials/linknacional-filebrowser-admin-display.php:271
+#: admin/partials/linknacional-filebrowser-admin-display.php:282
 #: public/LinkNacionalFilebrowserPublic.php:297
 msgid "Name"
 msgstr ""
@@ -604,8 +604,6 @@ msgid "Nothing to copy"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:162
-#: admin/LinkNacionalFilebrowserAdmin.php:181
-#: admin/LinkNacionalFilebrowserAdmin.php:182
 #: public/LinkNacionalFilebrowserPublic.php:327
 msgid "File Browser"
 msgstr ""
@@ -616,7 +614,7 @@ msgid "URL"
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:164
-#: admin/partials/linknacional-filebrowser-admin-display.php:220
+#: admin/partials/linknacional-filebrowser-admin-display.php:241
 #: public/LinkNacionalFilebrowserPublic.php:329
 msgid "Description"
 msgstr ""
@@ -690,12 +688,14 @@ msgstr ""
 msgid "Next page"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:198
-msgid "You do not have sufficient permissions to access this page."
+#: admin/LinkNacionalFilebrowserAdmin.php:181
+#: admin/LinkNacionalFilebrowserAdmin.php:182
+#: admin/LinkNacionalFilebrowserAdmin.php:213
+msgid "Document Library"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserAdmin.php:213
-msgid "File Browser Manager"
+#: admin/LinkNacionalFilebrowserAdmin.php:198
+msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
 #: admin/LinkNacionalFilebrowserAdmin.php:258
@@ -909,7 +909,7 @@ msgid "Migration complete: %1$d folders and %2$d files migrated."
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:30
-msgid "Organize your files and share them anywhere with a shortcode."
+msgid "Display your document library on any page with the Document Library block or the shortcode."
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:35
@@ -999,104 +999,132 @@ msgid "Display it on your site"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:197
-msgid "Copy the shortcode below"
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:198
-msgid "Open the page or post where you want the browser"
+msgid "With the block (recommended)"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:199
-msgid "Add a shortcode block in your editor"
+msgid "Open the page or post where you want the library"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:200
-msgid "Paste the shortcode and publish"
+msgid "Add the Document Library block"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:205
-msgid "Copy"
+#: admin/partials/linknacional-filebrowser-admin-display.php:201
+msgid "Set the options in the block sidebar — the preview updates live in the editor"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:202
+msgid "Publish"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:204
+msgid "The block shows the real library in the editor: open folders and preview files before publishing."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:206
+msgid "With the shortcode"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:208
+msgid "Copy the shortcode below"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:209
+msgid "Add a shortcode block in your editor"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:210
+msgid "Paste the shortcode and publish"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:215
+msgid "Copy"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:218
 msgid "The browser displays every folder and file you create here. Visitors can browse and download files — read-only."
 msgstr ""
 
 #. translators: %s: maximum upload size (e.g. 8 MB)
-#: admin/partials/linknacional-filebrowser-admin-display.php:212
+#: admin/partials/linknacional-filebrowser-admin-display.php:222
 #, php-format
 msgid "Maximum upload size: %s"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:218
-msgid "Shortcode attributes"
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:220
-msgid "Attribute"
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:220
-msgid "Default"
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:222
-msgid "Folder to open on load."
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:223
-msgid "Folder id, name, or path used as the tree root (e.g. root=\"Projects\"). Everything outside it is hidden."
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:224
-msgid "Comma-separated folder names to hide (case-insensitive), e.g. exclude=\"Drafts,Archive\"."
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:225
-msgid "Show the search box."
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:226
-msgid "Show the breadcrumb trail."
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:227
-msgid "Show the folder sidebar."
-msgstr ""
-
 #: admin/partials/linknacional-filebrowser-admin-display.php:228
-msgid "grid or list."
-msgstr ""
-
-#: admin/partials/linknacional-filebrowser-admin-display.php:234
 msgid "Tips"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:236
+#: admin/partials/linknacional-filebrowser-admin-display.php:230
+msgid "Use the Document Library block to place the library with a live preview in the editor."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:231
 msgid "Drag & drop several files onto the upload area to upload them at once."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:237
+#: admin/partials/linknacional-filebrowser-admin-display.php:232
 msgid "Drag a file or folder onto another folder to move it."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:238
+#: admin/partials/linknacional-filebrowser-admin-display.php:233
 msgid "Use the ⋯ menu on each item to open, download, rename, copy the link, or delete."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:239
+#: admin/partials/linknacional-filebrowser-admin-display.php:234
 msgid "Tick the checkboxes to run bulk actions."
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:252
+#: admin/partials/linknacional-filebrowser-admin-display.php:239
+msgid "Shortcode attributes"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:241
+msgid "Attribute"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:241
+msgid "Default"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:243
+msgid "Folder to open on load."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:244
+msgid "Folder id, name, or path used as the tree root (e.g. root=\"Projects\"). Everything outside it is hidden."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:245
+msgid "Comma-separated folder names to hide (case-insensitive), e.g. exclude=\"Drafts,Archive\"."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:246
+msgid "Show the search box."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:247
+msgid "Show the breadcrumb trail."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:248
+msgid "Show the folder sidebar."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:249
+msgid "grid or list."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-admin-display.php:263
 msgid "Create New Folder"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:291
+#: admin/partials/linknacional-filebrowser-admin-display.php:302
 msgid "Destination folder"
 msgstr ""
 
-#: admin/partials/linknacional-filebrowser-admin-display.php:295
+#: admin/partials/linknacional-filebrowser-admin-display.php:306
 msgid "Move"
 msgstr ""
 
@@ -1152,59 +1180,59 @@ msgstr ""
 msgid "Search term is required"
 msgstr ""
 
-#: includes/block/editor.js:25
+#: includes/block/editor.js:26
 msgid "Loading the document library preview…"
 msgstr ""
 
-#: includes/block/editor.js:56
+#: includes/block/editor.js:57
 msgid "Document Library settings"
 msgstr ""
 
-#: includes/block/editor.js:58
+#: includes/block/editor.js:59
 msgid "Layout"
 msgstr ""
 
-#: includes/block/editor.js:61
+#: includes/block/editor.js:62
 msgid "Grid"
 msgstr ""
 
-#: includes/block/editor.js:62
+#: includes/block/editor.js:63
 msgid "List"
 msgstr ""
 
-#: includes/block/editor.js:69
+#: includes/block/editor.js:70
 msgid "Show search"
 msgstr ""
 
-#: includes/block/editor.js:76
+#: includes/block/editor.js:77
 msgid "Show breadcrumb"
 msgstr ""
 
-#: includes/block/editor.js:83
+#: includes/block/editor.js:84
 msgid "Show folder tree"
 msgstr ""
 
-#: includes/block/editor.js:90
+#: includes/block/editor.js:91
 msgid "Start folder (name or path)"
 msgstr ""
 
-#: includes/block/editor.js:91
+#: includes/block/editor.js:92
 msgid "Leave empty to start at the top-level Home."
 msgstr ""
 
-#: includes/block/editor.js:98
+#: includes/block/editor.js:99
 msgid "Hide folders (comma-separated)"
 msgstr ""
 
-#: includes/block/editor.js:99
+#: includes/block/editor.js:100
 msgid "Folder names or paths hidden from the library."
 msgstr ""
 
-#: includes/block/editor.js:106
+#: includes/block/editor.js:107
 msgid "Folder ID"
 msgstr ""
 
-#: includes/block/editor.js:107
+#: includes/block/editor.js:108
 msgid "Numeric folder ID; overrides the start folder when set."
 msgstr ""
 

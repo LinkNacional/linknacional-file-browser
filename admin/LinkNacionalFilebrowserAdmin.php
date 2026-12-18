@@ -178,8 +178,8 @@ class LinkNacionalFilebrowserAdmin {
 
 	public function add_admin_menu() {
 		add_menu_page(
-			esc_html__('File Browser', 'linknacional-file-browser'),
-			esc_html__('File Browser', 'linknacional-file-browser'),
+			esc_html__('Document Library', 'linknacional-file-browser'),
+			esc_html__('Document Library', 'linknacional-file-browser'),
 			'manage_options',
 			'linknacional-filebrowser',
 			array($this, 'admin_page'),
@@ -210,7 +210,7 @@ class LinkNacionalFilebrowserAdmin {
 	 */
 	private function get_admin_page_data() {
 		return array(
-			'title'              => __( 'File Browser Manager', 'linknacional-file-browser' ),
+			'title'              => __( 'Document Library', 'linknacional-file-browser' ),
 			'shortcode'          => '[linkn_filebrowser]',
 			'migration_available' => $this->old_tables_exist(),
 			'allowed_extensions' => $this->get_allowed_extensions(),
