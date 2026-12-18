@@ -68,4 +68,29 @@ class LinkNacionalFilebrowserBlocks {
 
 		return $this->renderer->render_filebrowser_shortcode( $atts );
 	}
+
+	/**
+	 * Enqueue the public assets inside the block editor canvas.
+	 *
+	 * Hook: enqueue_block_assets. Core collects the iframed editor assets by
+	 * firing this action with the editor scripts flag forced off, so this is
+	 * where the public CSS/JS and the localized strings enter the canvas
+	 * without loading on every admin screen.
+	 */
+	public function enqueue_editor_preview_assets() {
+		if ( ! is_admin() ) {
+			return;
+		}
+		if ( ! has_filter( 'should_load_block_editor_scripts_and_styles', '__return_false' ) ) {
+			return;
+		}
+		$this->enqueue_preview_assets();
+	}
+
+	/**
+	 * Enqueue the same CSS/JS/localized strings used by the shortcode.
+	 */
+	public function enqueue_preview_assets() {
+		$this->renderer->enqueue_public_assets();
+	}
 }

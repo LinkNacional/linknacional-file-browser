@@ -13,23 +13,28 @@
 
 	var IMG_EXT = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
 
-	var state = {
-		nonce: '',
-		currentFolderId: 0,
-		rootId: 0,
-		excludeIds: [],
-		folders: [],
-		files: [],
-		view: 'grid',
-		sort: 'name-asc',
-		collection: 'files',
-		contents: null,
-		searchData: null,
-		searchActive: false,
-		drawerItem: null,
-		drawerFloorH: 0,
-		ready: false
-	};
+	function freshState() {
+		return {
+			nonce: cachedNonce,
+			currentFolderId: 0,
+			rootId: 0,
+			excludeIds: [],
+			folders: [],
+			files: [],
+			view: 'grid',
+			sort: 'name-asc',
+			collection: 'files',
+			contents: null,
+			searchData: null,
+			searchActive: false,
+			drawerItem: null,
+			drawerFloorH: 0,
+			ready: false
+		};
+	}
+
+	var cachedNonce = '';
+	var state = freshState();
 
 	/* ------------------------------------------------------------------ *
 	 *  Helpers
@@ -931,6 +936,11 @@
 	 * ------------------------------------------------------------------ */
 
 	function fetchAndSetNonce(onReady) {
+		if (cachedNonce) {
+			state.nonce = cachedNonce;
+			onReady();
+			return;
+		}
 		$.ajax({
 			url: L.ajax_url,
 			type: 'POST',
@@ -938,7 +948,8 @@
 			data: { action: 'linknacional_get_public_nonce', action_name: 'linknacional_filebrowser_public_nonce' },
 			success: function (response) {
 				if (response && response.success && response.data && response.data.nonce) {
-					state.nonce = response.data.nonce;
+					cachedNonce = response.data.nonce;
+					state.nonce = cachedNonce;
 				} else {
 					console.error('Failed to obtain nonce.');
 				}
@@ -1463,10 +1474,28 @@
 			openMenu($(this), itemFromEl($(this).closest('.lnfb-item')));
 		});
 
-		/* Boot */
+		/* Boot every container that lands in the DOM.
+		   The Gutenberg editor canvas replaces the iframe body after load and
+		   inserts the server-rendered markup once the REST preview resolves,
+		   so a cheap poll (plus an observer when the body allows it) keeps
+		   picking up new containers in both the frontend and the editor. */
+		maybeBoot();
+		window.setInterval(maybeBoot, 400);
+	});
+
+	function bootContainer($root) {
+		closeViewer();
+		closeDrawer();
+		closeMenu();
+		if (!$('#lnfb-toasts').length) {
+			$('body').append('<div id="lnfb-toasts" class="lnfb-toasts" aria-live="polite"></div>');
+		}
+		$('#lnfb-toasts').empty();
+		ensureDrawer();
+		state = freshState();
+		$root.attr('data-lnfb-booted', '1');
 		fetchAndSetNonce(function () {
-			var $root = container();
-			if (!$root.length) { return; }
+			if (!document.documentElement.contains($root[0])) { return; }
 			state.rootId = parseInt($root.data('root-id'), 10) || 0;
 			state.excludeIds = String($root.data('exclude-ids') || '').split(',').map(function (n) { return parseInt(n, 10) || 0; }).filter(function (n) { return n > 0; });
 			var initialFolder = parseInt($root.data('folder-id'), 10) || 0;
@@ -1475,6 +1504,15 @@
 			loadTree();
 			loadContents(initialFolder);
 		});
-	});
+	}
+
+	function maybeBoot() {
+		$('.linknacional-filebrowser-public').each(function () {
+			var $root = $(this);
+			if ($root.attr('data-lnfb-booted') === '1') { return; }
+			bootContainer($root);
+			return false;
+		});
+	}
 
 })(jQuery);
