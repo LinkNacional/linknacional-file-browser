@@ -10,7 +10,7 @@
  * @wordpress-plugin
  * Plugin Name:       Document Library – File Browser
  * Plugin URI:        https://www.linknacional.com.br
- * Description:       Searchable document library with nested folders, PDF and Office viewer, and temporary share links.
+ * Description:       Document library with a Gutenberg block and shortcode: nested folders, PDF and Office viewer, and temporary share links.
  * Version:           1.1.1
  * Requires at least: 6.0
  * Requires PHP:      8.2

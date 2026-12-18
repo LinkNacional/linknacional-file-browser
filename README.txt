@@ -8,11 +8,11 @@ Requires PHP: 8.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Turn WordPress into a searchable document library: nested folders, drag-and-drop uploads, fullscreen PDF and Office viewer, and temporary share links.
+Turn WordPress into a document library with a Gutenberg block or shortcode: folders, uploads, PDF and Office viewer, share links.
 
 == Description ==
 
-Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress/) site into a searchable document library. Organize PDF, Word, Excel, PowerPoint, OpenDocument and image files into nested folders, upload them with drag and drop, and display the whole library on the frontend with the `[linkn_filebrowser]` shortcode.
+Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress/) site into a searchable document library. Organize PDF, Word, Excel, PowerPoint, OpenDocument and image files into nested folders, upload them with drag and drop, and display the whole library on the frontend with the **Document Library block** (live, interactive preview in the editor) or the `[linkn_filebrowser]` shortcode.
 
 **Use it for:**
 
@@ -23,6 +23,7 @@ Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress
 
 **Key Features:**
 
+* **Gutenberg Block** — Place the library on any page with the Document Library block: configure folders, layout and visibility in the block sidebar and browse the real library in the editor preview
 * **Hierarchical Folder System** — Create nested folders organized like a file explorer
 * **Multiple File Uploads** — Drag & drop a multi-file queue with per-file progress; PDF, Word, Excel, PowerPoint, OpenDocument and images supported
 * **Search Interface** — Quick file and folder search on the frontend
@@ -50,15 +51,25 @@ Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress
 1. Upload the plugin to the `/wp-content/plugins/linknacional-file-browser/` directory
 2. Activate the plugin through the 'Plugins' menu in [WordPress](https://www.linknacional.com.br/wordpress/)
 3. The plugin will automatically create the required database tables
-4. Go to 'File Browser' in the admin menu to start organizing your files
+4. Go to 'Document Library' in the admin menu to start organizing your files
+5. Add the Document Library block to any page, or place the `[linkn_filebrowser]` shortcode
 
 == Frequently Asked Questions ==
+
+= How do I display the library on my site? =
+
+There are two ways:
+
+* **Document Library block (recommended)** — open the page or post, add the Document Library block and adjust folders, layout and visibility in the block sidebar. The editor shows the real library, so you can open folders and preview files before publishing. Works in block themes and classic themes.
+* **Shortcode** — add a shortcode block and paste `[linkn_filebrowser]` (or one of the examples below) for fine-grained control or classic themes.
+
+Both render the same library and accept the same options.
 
 = How do I use the shortcode? =
 
 The plugin includes an instructions panel in the admin area with practical examples and copy buttons.
 
-Go to 'File Browser' in the admin menu for complete usage instructions.
+Go to 'Document Library' in the admin menu for complete usage instructions.
 
 **Basic usage:**
 `[linkn_filebrowser]`
@@ -76,15 +87,15 @@ Go to 'File Browser' in the admin menu for complete usage instructions.
 
 = Where do I find usage instructions? =
 
-The plugin admin panel includes an instructions block with:
+The plugin admin panel (Document Library > Help) includes instructions for:
+* Adding the block
 * Shortcode examples
 * Copy shortcode buttons
 * Usage tips
-* Feature guide
 
 = How do I organize files into folders? =
 
-1. Go to 'File Browser' in the admin menu
+1. Go to 'Document Library' in the admin menu
 2. Read the instructions at the top of the page
 3. Click 'Create Folder' to create a new folder
 4. Navigate to the desired folder and click 'Upload Files'

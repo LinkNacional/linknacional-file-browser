@@ -7,6 +7,7 @@ O [plugin](https://www.linknacional.com.br/wordpress/plugins/) grátis para [Wor
 - **Interface Admin Moderna**: Painel administrativo com drag & drop
 - **Gerenciamento de Pastas**: Criação, edição e exclusão de pastas
 - **Upload de Arquivos**: Suporte a múltiplos formatos
+- **Bloco Gutenberg**: o bloco "Biblioteca de Documentos" insere a biblioteca em qualquer página, com prévia interativa no editor
 - **Shortcode Frontend**: Exibição de arquivos no frontend
 - **Navegador de Pastas**: Árvore de diretórios para navegação rápida
 - **Busca Avançada**: Pesquisa em tempo real com contexto de localização
@@ -46,7 +47,7 @@ O [plugin](https://www.linknacional.com.br/wordpress/plugins/) grátis para [Wor
 1. Adicione o plugin pelo admin do WP ou faça upload do plugin para `/wp-content/plugins/`
 2. Ative o plugin no painel administrativo
 3. Configure as permissões necessárias
-4. Use o shortcode `[linkn_filebrowser]` para exibir no frontend
+4. Use o bloco "Biblioteca de Documentos" no editor ou o shortcode `[linkn_filebrowser]` para exibir no frontend
 
 ## 📋 Requisitos
 
@@ -65,12 +66,16 @@ O [plugin](https://www.linknacional.com.br/wordpress/plugins/) grátis para [Wor
 ## 📝 Uso
 
 ### Painel Administrativo
-Acesse "File Browser" no menu administrativo para:
+Acesse "Document Library" no menu administrativo para:
 - Criar e gerenciar pastas
 - Fazer upload de arquivos
 - Organizar conteúdo
-- Visualizar instruções de uso do shortcode
+- Visualizar as instruções do bloco e do shortcode na aba Ajuda
 - Copiar shortcodes com um clique
+
+### Como Usar o Bloco
+
+No editor de páginas, adicione o bloco **Biblioteca de Documentos** (categoria Mídia). Configure pasta inicial, layout e visibilidade na barra lateral do bloco — a prévia no editor mostra a biblioteca real.
 
 ### Como Usar o Shortcode
 
