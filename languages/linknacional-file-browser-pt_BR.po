@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Link Nacional File Browser 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-"
 "browser\n"
-"POT-Creation-Date: 2026-12-18T18:12:40+00:00\n"
+"POT-Creation-Date: 2026-12-21T14:22:41+00:00\n"
 "PO-Revision-Date: 2026-09-30T16:51:50+00:00\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -29,9 +29,10 @@ msgstr "https://www.linknacional.com.br"
 
 #. Description of the plugin
 #: linknacional-file-browser.php:13
+#, fuzzy
 msgid ""
-"Searchable document library with nested folders, PDF and Office viewer, and "
-"temporary share links."
+"Document library with a Gutenberg block and shortcode: nested folders, PDF "
+"and Office viewer, and temporary share links."
 msgstr ""
 "Biblioteca de documentos pesquisável com pastas aninhadas, visualizador de "
 "PDF e Office e links temporários de compartilhamento."
@@ -162,6 +163,7 @@ msgstr "Confirmar"
 #: admin/partials/linknacional-filebrowser-admin-display.php:289
 #: admin/partials/linknacional-filebrowser-admin-display.php:305
 #: admin/partials/linknacional-filebrowser-admin-display.php:317
+#: admin/partials/linknacional-filebrowser-deactivation.php:50
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -321,6 +323,7 @@ msgstr "Limpar"
 #: admin/partials/linknacional-filebrowser-admin-display.php:262
 #: admin/partials/linknacional-filebrowser-admin-display.php:279
 #: admin/partials/linknacional-filebrowser-admin-display.php:299
+#: admin/partials/linknacional-filebrowser-deactivation.php:19
 #: public/LinkNacionalFilebrowserPublic.php:232
 #: public/LinkNacionalFilebrowserPublic.php:293
 msgid "Close"
@@ -733,6 +736,7 @@ msgstr "Método de requisição inválido."
 #: admin/LinkNacionalFilebrowserAdmin.php:1344
 #: admin/LinkNacionalFilebrowserAdmin.php:1357
 #: admin/LinkNacionalFilebrowserAdmin.php:1399
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:105
 msgid "Insufficient permissions"
 msgstr "Permissões insuficientes"
 
@@ -917,11 +921,59 @@ msgstr "Pasta movida com sucesso"
 msgid "Migration complete: %1$d folders and %2$d files migrated."
 msgstr "Migração concluída: %1$d pastas e %2$d arquivos migrados."
 
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:28
+msgid "I am only deactivating temporarily"
+msgstr "Estou apenas desativando temporariamente"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:29
+msgid "I no longer need the plugin"
+msgstr "Não preciso mais do plugin"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:30
+msgid "I ran into a problem"
+msgstr "Tive um problema"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:31
+msgid "A feature was missing"
+msgstr "Faltou uma funcionalidade"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:32
+msgid "Other reason"
+msgstr "Outro motivo"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:72
+#: admin/partials/linknacional-filebrowser-deactivation.php:52
+msgid "Send feedback and deactivate"
+msgstr "Enviar feedback e desativar"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:73
+msgid "Sending…"
+msgstr "Enviando…"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:74
+msgid "Could not send the feedback. You can still deactivate."
+msgstr "Não foi possível enviar o feedback. Você ainda pode desativar."
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:115
+msgid "Invalid reason"
+msgstr "Motivo inválido"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:151
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:157
+msgid "Could not send the feedback"
+msgstr "Não foi possível enviar o feedback"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:160
+msgid "Thank you for the feedback"
+msgstr "Obrigado pelo feedback"
+
 #: admin/partials/linknacional-filebrowser-admin-display.php:30
 msgid ""
 "Display your document library on any page with the Document Library block or "
 "the shortcode."
-msgstr "Exiba sua biblioteca de documentos em qualquer página com o bloco Biblioteca de Documentos ou com o shortcode."
+msgstr ""
+"Exiba sua biblioteca de documentos em qualquer página com o bloco Biblioteca "
+"de Documentos ou com o shortcode."
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:35
 msgid "Files"
@@ -1028,7 +1080,9 @@ msgstr "Adicione o bloco Biblioteca de Documentos"
 #: admin/partials/linknacional-filebrowser-admin-display.php:201
 msgid ""
 "Set the options in the block sidebar — the preview updates live in the editor"
-msgstr "Ajuste as opções na barra lateral do bloco — a prévia atualiza em tempo real no editor"
+msgstr ""
+"Ajuste as opções na barra lateral do bloco — a prévia atualiza em tempo real "
+"no editor"
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:202
 msgid "Publish"
@@ -1038,7 +1092,9 @@ msgstr "Publique"
 msgid ""
 "The block shows the real library in the editor: open folders and preview "
 "files before publishing."
-msgstr "O bloco mostra a biblioteca real no editor: abra pastas e visualize arquivos antes de publicar."
+msgstr ""
+"O bloco mostra a biblioteca real no editor: abra pastas e visualize arquivos "
+"antes de publicar."
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:206
 msgid "With the shortcode"
@@ -1082,7 +1138,9 @@ msgstr "Dicas"
 msgid ""
 "Use the Document Library block to place the library with a live preview in "
 "the editor."
-msgstr "Use o bloco Biblioteca de Documentos para inserir a biblioteca com prévia interativa no editor."
+msgstr ""
+"Use o bloco Biblioteca de Documentos para inserir a biblioteca com prévia "
+"interativa no editor."
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:231
 msgid "Drag & drop several files onto the upload area to upload them at once."
@@ -1164,6 +1222,42 @@ msgstr "Pasta de destino"
 #: admin/partials/linknacional-filebrowser-admin-display.php:306
 msgid "Move"
 msgstr "Mover"
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:21
+msgid "Before you go, tell us what happened"
+msgstr "Antes de sair, conte o que aconteceu"
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:22
+msgid ""
+"Document Library is being deactivated. If you have a minute, tell us why — "
+"we read every answer and use it to improve the plugin."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:26
+msgid "Reason for deactivation"
+msgstr "Motivo da desativação"
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:36
+msgid "What happened? (optional)"
+msgstr "O que aconteceu? (opcional)"
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:37
+msgid "Describe the issue or what was missing…"
+msgstr "Descreva o problema ou o que faltou…"
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:41
+msgid "Email (optional, only if we may reach out)"
+msgstr "E-mail (opcional, apenas se pudermos entrar em contato)"
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:45
+msgid ""
+"The reason, message, email (if provided), plugin version and site URL are "
+"sent to the Link Nacional feedback API only when you click “Send feedback”."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:51
+msgid "Deactivate without feedback"
+msgstr "Desativar sem feedback"
 
 #: public/LinkNacionalFilebrowserPublic.php:191
 msgid "This link is invalid or has expired."

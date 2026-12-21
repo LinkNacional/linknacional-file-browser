@@ -113,6 +113,16 @@ Users can:
 
 Yes! The plugin is built with responsive design and automatically adapts to tablets and smartphones.
 
+== External services ==
+
+This plugin sends an optional deactivation feedback to the Link Nacional API when the user chooses to submit it from the deactivation popup on the Plugins screen.
+
+* Service: Link Nacional Feedback API — https://api.linknacional.com/v2/feedback
+* Data sent (only on submit): plugin slug, selected reason, message text, email address (if the user fills it in), plugin version and the site URL.
+* When: only after the user clicks “Send feedback and deactivate”. Deactivating without feedback sends nothing.
+* Service terms: https://www.linknacional.com.br/termos-de-uso/
+* Privacy policy: https://www.linknacional.com.br/politica-de-privacidade/
+
 == Screenshots ==
 
 1. Frontend — Document library home with folders and search

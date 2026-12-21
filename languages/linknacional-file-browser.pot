@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T18:12:40+00:00\n"
+"POT-Creation-Date: 2026-12-21T14:22:41+00:00\n"
 "Project-Id-Version: Document Library – File Browser 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-browser\n"
 "X-Domain: linknacional-file-browser\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: linknacional-file-browser.php:13
-msgid "Searchable document library with nested folders, PDF and Office viewer, and temporary share links."
+msgid "Document library with a Gutenberg block and shortcode: nested folders, PDF and Office viewer, and temporary share links."
 msgstr ""
 
 #. Author of the plugin
@@ -155,6 +155,7 @@ msgstr ""
 #: admin/partials/linknacional-filebrowser-admin-display.php:289
 #: admin/partials/linknacional-filebrowser-admin-display.php:305
 #: admin/partials/linknacional-filebrowser-admin-display.php:317
+#: admin/partials/linknacional-filebrowser-deactivation.php:50
 msgid "Cancel"
 msgstr ""
 
@@ -314,6 +315,7 @@ msgstr ""
 #: admin/partials/linknacional-filebrowser-admin-display.php:262
 #: admin/partials/linknacional-filebrowser-admin-display.php:279
 #: admin/partials/linknacional-filebrowser-admin-display.php:299
+#: admin/partials/linknacional-filebrowser-deactivation.php:19
 #: public/LinkNacionalFilebrowserPublic.php:232
 #: public/LinkNacionalFilebrowserPublic.php:293
 msgid "Close"
@@ -726,6 +728,7 @@ msgstr ""
 #: admin/LinkNacionalFilebrowserAdmin.php:1344
 #: admin/LinkNacionalFilebrowserAdmin.php:1357
 #: admin/LinkNacionalFilebrowserAdmin.php:1399
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:105
 msgid "Insufficient permissions"
 msgstr ""
 
@@ -906,6 +909,52 @@ msgstr ""
 #: admin/LinkNacionalFilebrowserAdmin.php:1527
 #, php-format
 msgid "Migration complete: %1$d folders and %2$d files migrated."
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:28
+msgid "I am only deactivating temporarily"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:29
+msgid "I no longer need the plugin"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:30
+msgid "I ran into a problem"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:31
+msgid "A feature was missing"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:32
+msgid "Other reason"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:72
+#: admin/partials/linknacional-filebrowser-deactivation.php:52
+msgid "Send feedback and deactivate"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:73
+msgid "Sending…"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:74
+msgid "Could not send the feedback. You can still deactivate."
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:115
+msgid "Invalid reason"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:151
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:157
+msgid "Could not send the feedback"
+msgstr ""
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:160
+msgid "Thank you for the feedback"
 msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:30
@@ -1126,6 +1175,38 @@ msgstr ""
 
 #: admin/partials/linknacional-filebrowser-admin-display.php:306
 msgid "Move"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:21
+msgid "Before you go, tell us what happened"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:22
+msgid "Document Library is being deactivated. If you have a minute, tell us why — we read every answer and use it to improve the plugin."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:26
+msgid "Reason for deactivation"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:36
+msgid "What happened? (optional)"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:37
+msgid "Describe the issue or what was missing…"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:41
+msgid "Email (optional, only if we may reach out)"
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:45
+msgid "The reason, message, email (if provided), plugin version and site URL are sent to the Link Nacional feedback API only when you click “Send feedback”."
+msgstr ""
+
+#: admin/partials/linknacional-filebrowser-deactivation.php:51
+msgid "Deactivate without feedback"
 msgstr ""
 
 #: public/LinkNacionalFilebrowserPublic.php:191

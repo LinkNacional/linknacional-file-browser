@@ -5,6 +5,7 @@ namespace LinkNacional\Filebrowser\Includes;
 use LinkNacional\Filebrowser\Includes\LinkNacionalFilebrowserLoader;
 use LinkNacional\Filebrowser\Includes\LinkNacionalFilebrowserActivator;
 use LinkNacional\Filebrowser\Admin\LinkNacionalFilebrowserAdmin;
+use LinkNacional\Filebrowser\Admin\LinkNacionalFilebrowserDeactivationFeedback;
 use LinkNacional\Filebrowser\Public\LinkNacionalFilebrowserPublic;
 
 class LinkNacionalFilebrowser {
@@ -44,6 +45,11 @@ class LinkNacionalFilebrowser {
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_styles' );
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts' );
 		$this->loader->add_action( 'admin_menu', $plugin_admin, 'add_admin_menu' );
+
+		$deactivation_feedback = new LinkNacionalFilebrowserDeactivationFeedback();
+		$this->loader->add_action( 'admin_enqueue_scripts', $deactivation_feedback, 'enqueue_assets' );
+		$this->loader->add_action( 'admin_footer-plugins.php', $deactivation_feedback, 'render_popup' );
+		$this->loader->add_action( 'wp_ajax_' . LinkNacionalFilebrowserDeactivationFeedback::AJAX_ACTION, $deactivation_feedback, 'submit_ajax' );
 		$this->loader->add_action( 'wp_ajax_linknacional_create_folder', $plugin_admin, 'create_folder_ajax' );
 		$this->loader->add_action( 'wp_ajax_linknacional_upload_file', $plugin_admin, 'upload_file_ajax' );
 		$this->loader->add_action( 'wp_ajax_linknacional_delete_folder', $plugin_admin, 'delete_folder_ajax' );
