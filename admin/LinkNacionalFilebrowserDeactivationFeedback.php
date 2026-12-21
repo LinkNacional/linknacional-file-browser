@@ -15,7 +15,7 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 
 	public const AJAX_ACTION   = 'linknacional_filebrowser_deactivation_feedback';
 	public const MESSAGE_MAX   = 2000;
-	public const API_URL       = 'http://192.168.15.96:8000/v2/feedback';
+	public const API_URL       = 'https://api.linknacional.com/v2/feedback';
 	public const SCRIPT_HANDLE = 'linknacional-filebrowser-deactivation';
 
 	/**
