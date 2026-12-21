@@ -160,7 +160,7 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 		$decoded = json_decode( $response, true );
 
 		$this->assertTrue( $decoded['success'] ?? null, 'Envio válido deve retornar success.' );
-		$this->assertSame( 'https://api.linknacional.com/v2/feedback', $this->http_url, 'O endpoint deve ser o v2/feedback da API.' );
+		$this->assertSame( 'http://192.168.15.96:8000/v2/feedback', $this->http_url, 'O endpoint deve ser o v2/feedback da API.' );
 		$this->assertSame( 'POST', $this->http_request['method'], 'O envio deve ser POST.' );
 
 		$body = json_decode( $this->http_request['body'], true );
