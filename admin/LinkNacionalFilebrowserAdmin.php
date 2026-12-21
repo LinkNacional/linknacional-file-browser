@@ -15,6 +15,29 @@ class LinkNacionalFilebrowserAdmin {
 	public function __construct( $plugin_name, $version ) {
 		$this->plugin_name = $plugin_name;
 		$this->version = $version;
+
+		add_filter(
+			'plugin_action_links_' . plugin_basename( LINKNACIONAL_FILEBROWSER_PLUGIN_PATH . 'linknacional-file-browser.php' ),
+			array( $this, 'add_settings_link' )
+		);
+	}
+
+	/**
+	 * Adds the "Settings" link to the plugin row on the Plugins screen.
+	 *
+	 * @param array $links Existing row actions.
+	 * @return array
+	 */
+	public function add_settings_link( $links ) {
+		$url = admin_url( 'admin.php?page=linknacional-filebrowser' );
+
+		$links['settings'] = sprintf(
+			'<a href="%1$s">%2$s</a>',
+			esc_url( $url ),
+			esc_html__( 'Settings', 'linknacional-file-browser' )
+		);
+
+		return $links;
 	}
 
 	public function enqueue_styles( $hook_suffix ) {
