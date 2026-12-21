@@ -1,3 +1,11 @@
+# 2.0.0 - 21/12/2026
+* Bloco Gutenberg "Document Library" (issue #5) com prévia interativa no editor: navegação de pastas, drawer e visualizador de PDF/Office.
+* Aba Ajuda da página admin renovada com o bloco, o shortcode, exemplos copiáveis e correção da tabela de atributos no desktop.
+* Página admin renomeada para "Document Library" e padrões de `root`/`exclude` corrigidos.
+* Listagem reposicionada como biblioteca de documentos (título, tags, descrição e capturas em inglês e pt_BR).
+* Popup de feedback opcional ao desativar o plugin (serviço externo documentado no readme).
+* `Tested up to` atualizado para 7.2 e suíte de testes de integração com PHPUnit.
+
 # 1.1.1 - 05/10/2026
 * Uploads: suporte a upload de ODT, ODS, ODP e RTF.
 * Copy link passa a gerar o link do visualizador e limpa automaticamente os tokens expirados.

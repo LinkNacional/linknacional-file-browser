@@ -18,7 +18,7 @@ class LinkNacionalFilebrowser {
 		if ( defined( 'LINKNACIONAL_FILEBROWSER_VERSION' ) ) {
 			$this->version = LINKNACIONAL_FILEBROWSER_VERSION;
 		} else {
-			$this->version = '1.1.1';
+			$this->version = '2.0.0';
 		}
 		$this->plugin_name = 'linknacional-file-browser';
 

@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Link Nacional File Browser 1.1.0\n"
+"Project-Id-Version: Document Library – File Browser 2.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linknacional-file-"
 "browser\n"
 "POT-Creation-Date: 2026-12-21T14:22:41+00:00\n"

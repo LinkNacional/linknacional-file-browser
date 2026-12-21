@@ -3,7 +3,7 @@ Contributors: linknacional
 Tags: document library, file browser, documents, pdf viewer, folders
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 1.1.1
+Stable tag: 2.0.0
 Requires PHP: 8.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -133,6 +133,14 @@ This plugin sends an optional deactivation feedback to the Link Nacional API whe
 
 == Changelog ==
 
+= 2.0.0 - 2026-12-21 =
+* New Gutenberg block "Document Library" with an interactive editor preview: browse folders, open the details drawer and view PDF/Office files.
+* Refreshed Help tab with block and shortcode instructions, copyable examples, and a fixed attributes table on desktop.
+* Admin page renamed to "Document Library" and `root`/`exclude` defaults corrected.
+* Listing repositioned as a document library (title, tags, short description and English/pt_BR screenshots).
+* Optional deactivation feedback popup (external service documented in the readme).
+* Bumped `Tested up to` to 7.2 and added an integration test suite with PHPUnit.
+
 = 1.1.1 - 2026-10-05 =
 * Uploads: added support for ODT, ODS, ODP and RTF documents.
 * Copy link now generates the viewer link and automatically cleans up expired tokens.
@@ -201,6 +209,9 @@ For technical support, contact us:
 This plugin is licensed under GPL v2 or later.
 
 == Upgrade Notice ==
+
+= 2.0.0 - 2026-12-21 =
+New Gutenberg block with interactive editor preview, refreshed admin Help tab, and an optional deactivation feedback popup.
 
 = 1.1.1 - 2026-10-05 =
 ODT/ODS/ODP/RTF uploads, viewer share links with automatic token cleanup, a Copy for AI button, and Plugin Check fixes.

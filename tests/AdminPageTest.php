@@ -89,7 +89,7 @@ class AdminPageTest extends WP_UnitTestCase {
 	public function test_menu_and_heading_use_the_new_plugin_name() {
 		wp_set_current_user( self::factory()->user->create( array( 'role' => 'administrator' ) ) );
 
-		$admin = new LinkNacionalFilebrowserAdmin( 'linknacional-file-browser', '1.1.1' );
+		$admin = new LinkNacionalFilebrowserAdmin( 'linknacional-file-browser', '2.0.0' );
 		$admin->add_admin_menu();
 
 		global $menu;
