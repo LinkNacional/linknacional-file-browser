@@ -16,6 +16,7 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 	public const AJAX_ACTION   = 'linknacional_filebrowser_deactivation_feedback';
 	public const MESSAGE_MAX   = 2000;
 	public const API_URL       = 'https://api.linknacional.com/v2/feedback';
+	public const FEEDBACK_KEY  = 'NDRjOTY0Y2Q4NWExNzg4ZmI0NmVmNzI2ZWYyYTdhZWQ=';
 	public const SCRIPT_HANDLE = 'linknacional-filebrowser-deactivation';
 
 	/**
@@ -140,8 +141,9 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 			array(
 				'timeout' => 5,
 				'headers' => array(
-					'Content-Type' => 'application/json',
-					'Accept'       => 'application/json',
+					'Content-Type'    => 'application/json',
+					'Accept'          => 'application/json',
+					'X-LN-Feedback-Key' => self::FEEDBACK_KEY,
 				),
 				'body'    => wp_json_encode( $payload ),
 			)

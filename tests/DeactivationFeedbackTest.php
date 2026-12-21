@@ -170,6 +170,18 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 		$this->assertSame( 'user@example.com', $body['email'], 'O e-mail deve ir no payload.' );
 		$this->assertSame( LINKNACIONAL_FILEBROWSER_VERSION, $body['version'], 'A versão do plugin deve ir no payload.' );
 		$this->assertSame( home_url(), $body['site'], 'A URL do site deve ir no payload.' );
+
+		$headers = array_change_key_case( $this->http_request['headers'], CASE_LOWER );
+		$this->assertArrayHasKey( 'x-ln-feedback-key', $headers, 'O envio deve levar o header com a chave compartilhada.' );
+		$this->assertSame(
+			LinkNacionalFilebrowserDeactivationFeedback::FEEDBACK_KEY,
+			$headers['x-ln-feedback-key'],
+			'O header deve carregar a chave compartilhada em base64.'
+		);
+		$this->assertNotFalse(
+			base64_decode( $headers['x-ln-feedback-key'], true ),
+			'A chave enviada precisa ser base64 válido que a API decodifica.'
+		);
 	}
 
 	public function test_submit_sanitizes_message_and_drops_invalid_email() {
