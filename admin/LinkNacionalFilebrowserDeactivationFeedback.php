@@ -74,6 +74,7 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 				'site'        => home_url(),
 				'submit_text' => __( 'Send feedback and deactivate', 'linknacional-file-browser' ),
 				'sending_text' => __( 'Sending…', 'linknacional-file-browser' ),
+				'deactivating_text' => __( 'Deactivating…', 'linknacional-file-browser' ),
 				'error_text'  => __( 'Could not send the feedback. You can still deactivate.', 'linknacional-file-browser' ),
 			)
 		);

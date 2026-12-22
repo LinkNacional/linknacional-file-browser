@@ -91,6 +91,7 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 		$this->assertStringContainsString( 'linknacionalDeactivation', (string) $localized, 'Os dados do popup devem ser localizados para o script.' );
 		$this->assertStringContainsString( 'linknacional-file-browser', (string) $localized, 'O slug do plugin deve ir nos dados localizados.' );
 		$this->assertStringContainsString( LinkNacionalFilebrowserDeactivationFeedback::AJAX_ACTION, (string) $localized, 'O action admin-ajax deve ir nos dados localizados.' );
+		$this->assertStringContainsString( 'Deactivating', (string) $localized, 'O estado do botão de desativar sem feedback deve dizer Deactivating.' );
 	}
 
 	public function test_popup_lists_every_api_feedback_type() {
@@ -122,6 +123,7 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 
 		$this->assertStringContainsString( 'deactivated_without_feedback', $js, 'O botão de desativar sem feedback deve registrar esse tipo.' );
 		$this->assertStringContainsString( 'sendSkip', $js, 'O botão de desativar sem feedback deve enviar o registro silencioso.' );
+		$this->assertStringContainsString( 'deactivating_text', $js, 'O botão de desativar sem feedback deve exibir o texto de desativação, não de envio.' );
 	}
 
 	public function test_get_types_lists_the_new_options_after_other() {

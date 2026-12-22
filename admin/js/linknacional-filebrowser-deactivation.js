@@ -16,6 +16,7 @@
 	var modal = null;
 	var pendingHref = '';
 	var busy = false;
+	var skipLabel = '';
 
 	function open(href) {
 		if (!modal) {
@@ -62,16 +63,17 @@
 		}
 	}
 
-	function setBusy(state) {
+	function setBusy(state, mode) {
 		busy = state;
 		var submit = modal.querySelector('#lkn-fb-deact-submit');
 		var skip = modal.querySelector('#lkn-fb-deact-skip');
 		if (submit) {
 			submit.disabled = state;
-			submit.textContent = state ? cfg.sending_text : cfg.submit_text;
+			submit.textContent = state ? (mode === 'skip' ? cfg.deactivating_text : cfg.sending_text) : cfg.submit_text;
 		}
 		if (skip) {
 			skip.disabled = state;
+			skip.textContent = state && mode === 'skip' ? cfg.deactivating_text : skipLabel;
 		}
 	}
 
@@ -81,7 +83,7 @@
 		if (busy) {
 			return;
 		}
-		setBusy(true);
+		setBusy(true, 'skip');
 
 		var body = new window.FormData();
 		body.append('action', cfg.action);
@@ -158,6 +160,11 @@
 		modal = document.getElementById('lkn-fb-deactivation');
 		if (!modal) {
 			return;
+		}
+
+		var skipButton = modal.querySelector('#lkn-fb-deact-skip');
+		if (skipButton) {
+			skipLabel = skipButton.textContent;
 		}
 
 		// Intercept the row's deactivate link (individual action).

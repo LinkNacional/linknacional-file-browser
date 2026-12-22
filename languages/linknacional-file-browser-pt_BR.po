@@ -952,6 +952,10 @@ msgid "Sending…"
 msgstr "Enviando…"
 
 #: admin/LinkNacionalFilebrowserDeactivationFeedback.php:75
+msgid "Deactivating…"
+msgstr "Desativando…"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:75
 msgid "Could not send the feedback. You can still deactivate."
 msgstr "Não foi possível enviar o feedback. Você ainda pode desativar."
 
