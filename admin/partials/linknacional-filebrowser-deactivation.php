@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<legend class="screen-reader-text"><?php esc_html_e( 'Reason for deactivation', 'linknacional-file-browser' ); ?></legend>
 				<?php foreach ( $data['types'] as $lknfb_type_key => $lknfb_type_label ) : ?>
 					<label class="lkn-fb-deact-option">
-						<input type="radio" name="type" value="<?php echo esc_attr( $lknfb_type_key ); ?>" <?php checked( 'other', $lknfb_type_key ); ?>>
+						<input type="radio" name="type" value="<?php echo esc_attr( $lknfb_type_key ); ?>" <?php checked( 'no_opinion', $lknfb_type_key ); ?>>
 						<span><?php echo esc_html( $lknfb_type_label ); ?></span>
 					</label>
 				<?php endforeach; ?>

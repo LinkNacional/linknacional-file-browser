@@ -938,6 +938,14 @@ msgstr "Faltou uma funcionalidade"
 msgid "Other reason"
 msgstr "Outro motivo"
 
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:34
+msgid "I prefer not to say"
+msgstr "Não quis informar"
+
+#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:35
+msgid "Deactivated without feedback"
+msgstr "Desativado sem feedback"
+
 #: admin/LinkNacionalFilebrowserDeactivationFeedback.php:73
 #: admin/partials/linknacional-filebrowser-deactivation.php:52
 msgid "Send feedback and deactivate"

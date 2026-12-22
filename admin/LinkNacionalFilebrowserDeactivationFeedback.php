@@ -31,6 +31,8 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 			'problem'         => __( 'I ran into a problem', 'linknacional-file-browser' ),
 			'missing_feature' => __( 'A feature was missing', 'linknacional-file-browser' ),
 			'other'           => __( 'Other reason', 'linknacional-file-browser' ),
+			'no_opinion'      => __( 'I prefer not to say', 'linknacional-file-browser' ),
+			'deactivated_without_feedback' => __( 'Deactivated without feedback', 'linknacional-file-browser' ),
 		);
 	}
 

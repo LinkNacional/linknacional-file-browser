@@ -75,6 +75,45 @@
 		}
 	}
 
+	/* "Deactivate without feedback" still records the deactivation: it posts the
+	   deactivated_without_feedback type silently and never blocks the action. */
+	function sendSkip() {
+		if (busy) {
+			return;
+		}
+		setBusy(true);
+
+		var body = new window.FormData();
+		body.append('action', cfg.action);
+		body.append('nonce', cfg.nonce);
+		body.append('type', 'deactivated_without_feedback');
+		body.append('message', '');
+		body.append('email', '');
+
+		var done = false;
+		function finish() {
+			if (done) {
+				return;
+			}
+			done = true;
+			proceed();
+		}
+
+		var timer = window.setTimeout(finish, 1500);
+
+		window.fetch(cfg.ajax_url, {
+			method: 'POST',
+			credentials: 'same-origin',
+			keepalive: true,
+			body: body
+		})
+			.then(finish)
+			.catch(finish)
+			.then(function () {
+				window.clearTimeout(timer);
+			});
+	}
+
 	function send(form) {
 		if (busy) {
 			return;
@@ -89,7 +128,7 @@
 		var body = new window.FormData();
 		body.append('action', cfg.action);
 		body.append('nonce', cfg.nonce);
-		body.append('type', typeInput ? typeInput.value : 'other');
+		body.append('type', typeInput ? typeInput.value : 'no_opinion');
 		body.append('message', messageInput ? messageInput.value : '');
 		body.append('email', emailInput ? emailInput.value : '');
 
@@ -154,7 +193,7 @@
 		});
 
 		modal.querySelector('#lkn-fb-deact-skip').addEventListener('click', function () {
-			proceed();
+			sendSkip();
 		});
 
 		modal.querySelector('#lkn-fb-deact-form').addEventListener('submit', function (event) {

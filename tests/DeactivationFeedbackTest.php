@@ -104,14 +104,34 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 
 		$this->assertStringContainsString( 'lkn-fb-deactivation', $html, 'O markup do popup deve ser renderizado.' );
 
-		foreach ( array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other' ) as $type ) {
+		foreach ( array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other', 'no_opinion', 'deactivated_without_feedback' ) as $type ) {
 			$this->assertStringContainsString( 'value="' . $type . '"', $html, 'O popup deve oferecer o tipo ' . $type . ' aceito pela API.' );
 		}
 
+		$this->assertMatchesRegularExpression( '/value="no_opinion"\s+checked=/', $html, 'O padrão marcado deve ser "Não quis informar".' );
+		$this->assertDoesNotMatchRegularExpression( '/value="other"\s+checked=/', $html, 'O tipo "Outro motivo" não pode mais vir marcado.' );
 		$this->assertStringContainsString( 'name="type"', $html, 'Os motivos precisam ser radios com name="type".' );
 		$this->assertStringContainsString( 'name="message"', $html, 'O popup deve ter o campo de mensagem.' );
 		$this->assertStringContainsString( 'name="email"', $html, 'O popup deve ter o campo de e-mail opcional.' );
 		$this->assertStringContainsString( 'maxlength="2000"', $html, 'A mensagem deve respeitar o limite de 2000 caracteres da API.' );
+	}
+
+	public function test_skip_button_sends_the_deactivated_without_feedback_type() {
+		$js = file_get_contents( dirname( __DIR__ ) . '/admin/js/linknacional-filebrowser-deactivation.js' );
+
+		$this->assertStringContainsString( 'deactivated_without_feedback', $js, 'O botão de desativar sem feedback deve registrar esse tipo.' );
+		$this->assertStringContainsString( 'sendSkip', $js, 'O botão de desativar sem feedback deve enviar o registro silencioso.' );
+	}
+
+	public function test_get_types_lists_the_new_options_after_other() {
+		$feedback = new LinkNacionalFilebrowserDeactivationFeedback();
+		$keys     = array_keys( $feedback->get_types() );
+
+		$this->assertSame(
+			array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other', 'no_opinion', 'deactivated_without_feedback' ),
+			$keys,
+			'As duas novas opções precisam vir depois de "other".'
+		);
 	}
 
 	public function test_submit_requires_a_valid_nonce() {
