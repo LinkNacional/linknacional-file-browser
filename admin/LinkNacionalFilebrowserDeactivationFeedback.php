@@ -18,6 +18,7 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 	public const API_URL       = 'https://api.linknacional.com/v2/feedback';
 	public const FEEDBACK_KEY  = 'NDRjOTY0Y2Q4NWExNzg4ZmI0NmVmNzI2ZWYyYTdhZWQ=';
 	public const SCRIPT_HANDLE = 'linknacional-filebrowser-deactivation';
+	public const SILENT_TYPE   = 'deactivated_without_feedback';
 
 	/**
 	 * Feedback types accepted by the API (`POST /v2/feedback`).
@@ -32,7 +33,6 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 			'missing_feature' => __( 'A feature was missing', 'linknacional-file-browser' ),
 			'other'           => __( 'Other reason', 'linknacional-file-browser' ),
 			'no_opinion'      => __( 'I prefer not to say', 'linknacional-file-browser' ),
-			'deactivated_without_feedback' => __( 'Deactivated without feedback', 'linknacional-file-browser' ),
 		);
 	}
 
@@ -114,7 +114,9 @@ class LinkNacionalFilebrowserDeactivationFeedback {
 		$email = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
 		// phpcs:enable WordPress.Security.NonceVerification.Missing
 
-		if ( ! array_key_exists( $type, $this->get_types() ) ) {
+		/* "Deactivated without feedback" is not a choice in the popup: it is only
+		   sent by the skip button, so it is accepted here but kept out of get_types(). */
+		if ( self::SILENT_TYPE !== $type && ! array_key_exists( $type, $this->get_types() ) ) {
 			wp_send_json_error( array( 'message' => __( 'Invalid reason', 'linknacional-file-browser' ) ), 400 );
 		}
 

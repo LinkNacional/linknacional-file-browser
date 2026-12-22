@@ -939,10 +939,6 @@ msgstr ""
 msgid "I prefer not to say"
 msgstr ""
 
-#: admin/LinkNacionalFilebrowserDeactivationFeedback.php:35
-msgid "Deactivated without feedback"
-msgstr ""
-
 #: admin/LinkNacionalFilebrowserDeactivationFeedback.php:73
 #: admin/partials/linknacional-filebrowser-deactivation.php:52
 msgid "Send feedback and deactivate"

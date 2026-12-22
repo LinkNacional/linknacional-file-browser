@@ -104,9 +104,10 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 
 		$this->assertStringContainsString( 'lkn-fb-deactivation', $html, 'O markup do popup deve ser renderizado.' );
 
-		foreach ( array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other', 'no_opinion', 'deactivated_without_feedback' ) as $type ) {
+		foreach ( array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other', 'no_opinion' ) as $type ) {
 			$this->assertStringContainsString( 'value="' . $type . '"', $html, 'O popup deve oferecer o tipo ' . $type . ' aceito pela API.' );
 		}
+		$this->assertStringNotContainsString( 'value="deactivated_without_feedback"', $html, 'O tipo de desativação silenciosa não pode aparecer como opção no popup.' );
 
 		$this->assertMatchesRegularExpression( '/value="no_opinion"\s+checked=/', $html, 'O padrão marcado deve ser "Não quis informar".' );
 		$this->assertDoesNotMatchRegularExpression( '/value="other"\s+checked=/', $html, 'O tipo "Outro motivo" não pode mais vir marcado.' );
@@ -128,10 +129,22 @@ class DeactivationFeedbackTest extends WP_Ajax_UnitTestCase {
 		$keys     = array_keys( $feedback->get_types() );
 
 		$this->assertSame(
-			array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other', 'no_opinion', 'deactivated_without_feedback' ),
+			array( 'temporary', 'no_need', 'problem', 'missing_feature', 'other', 'no_opinion' ),
 			$keys,
-			'As duas novas opções precisam vir depois de "other".'
+			'A opção "Não quis informar" deve vir depois de "other".'
 		);
+	}
+
+	public function test_submit_accepts_the_silent_deactivation_type() {
+		$this->as_admin();
+		$this->mock_http_success();
+
+		$response = $this->submit( array( 'type' => 'deactivated_without_feedback' ) );
+		$decoded  = json_decode( $response, true );
+
+		$this->assertTrue( $decoded['success'] ?? null, 'O tipo de desativação silenciosa deve ser aceito pelo handler.' );
+		$body = json_decode( $this->http_request['body'], true );
+		$this->assertSame( 'deactivated_without_feedback', $body['type'], 'O payload deve marcar apenas desativado sem feedback.' );
 	}
 
 	public function test_submit_requires_a_valid_nonce() {
