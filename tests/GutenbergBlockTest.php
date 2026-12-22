@@ -56,6 +56,16 @@ class GutenbergBlockTest extends WP_UnitTestCase {
 	}
 
 
+	public function test_block_declares_an_example_for_the_inserter_preview() {
+		$registered = WP_Block_Type_Registry::get_instance()->get_registered( self::BLOCK_NAME );
+
+		$this->assertNotEmpty( $registered->example, 'O bloco deve declarar example para o inserter renderizar o preview.' );
+		$this->assertIsArray( $registered->example, 'O example deve ser a estrutura do metadata.' );
+		$this->assertNotEmpty( $registered->example['attributes'] ?? array(), 'O example precisa de atributos iniciais.' );
+		$this->assertSame( 'grid', $registered->example['attributes']['layout'] ?? null, 'O preview deve iniciar no layout padrão.' );
+		$this->assertNotEmpty( $registered->example['viewportWidth'] ?? null, 'O preview do inserter precisa de viewportWidth.' );
+	}
+
 	public function test_editor_script_depends_on_server_side_render() {
 		$registered = WP_Block_Type_Registry::get_instance()->get_registered( self::BLOCK_NAME );
 		$this->assertNotEmpty( $registered->editor_script_handles, 'O bloco deve registrar o script do editor.' );

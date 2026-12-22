@@ -23,5 +23,14 @@
 		"layout": { "type": "string", "default": "grid" }
 	},
 	"editorScript": "file:./editor.js",
-	"editorStyle": "file:./editor.css"
+	"editorStyle": "file:./editor.css",
+	"example": {
+		"viewportWidth": 500,
+		"attributes": {
+			"layout": "grid",
+			"showSearch": true,
+			"showBreadcrumb": true,
+			"showFolderTree": true
+		}
+	}
 }
