@@ -119,7 +119,7 @@ This plugin sends an optional deactivation feedback to the Link Nacional API whe
 
 * Service: Link Nacional Feedback API — https://api.linknacional.com/v2/feedback
 * Data sent (only on submit): plugin slug, selected reason, message text, email address (if the user fills it in), plugin version and the site URL.
-* When: only after the user clicks “Send feedback and deactivate”. Deactivating without feedback sends nothing.
+* When: only after the user clicks “Send feedback and deactivate” or “Deactivate without feedback”. The skip button sends only the plugin slug, the reason "deactivated_without_feedback", the plugin version and the site URL; no message or email is sent.
 * Service terms: https://www.linknacional.com.br/termos-de-uso/
 * Privacy policy: https://www.linknacional.com.br/politica-de-privacidade/
 
