@@ -27,7 +27,7 @@ $linknacional_filebrowser_extensions = isset( $data['allowed_extensions'] ) ? $d
 			<span class="lkn-fb-logo"><i class="fas fa-folder-tree"></i></span>
 			<div>
 				<h1><?php echo esc_html( $data['title'] ); ?></h1>
-				<p class="lkn-fb-subtitle"><?php esc_html_e( 'Organize your files and share them anywhere with a shortcode.', 'linknacional-file-browser' ); ?></p>
+				<p class="lkn-fb-subtitle"><?php esc_html_e( 'Display your document library on any page with the Document Library block or the shortcode.', 'linknacional-file-browser' ); ?></p>
 			</div>
 		</div>
 		<nav class="lkn-fb-tabs" role="tablist">
@@ -193,9 +193,19 @@ $linknacional_filebrowser_extensions = isset( $data['allowed_extensions'] ) ? $d
 		<div class="lkn-fb-help-grid">
 			<div class="lkn-fb-card">
 				<h2><i class="fas fa-rocket"></i> <?php esc_html_e( 'Display it on your site', 'linknacional-file-browser' ); ?></h2>
+
+				<h3><i class="fas fa-cubes"></i> <?php esc_html_e( 'With the block (recommended)', 'linknacional-file-browser' ); ?></h3>
+				<ol>
+					<li><?php esc_html_e( 'Open the page or post where you want the library', 'linknacional-file-browser' ); ?></li>
+					<li><?php esc_html_e( 'Add the Document Library block', 'linknacional-file-browser' ); ?></li>
+					<li><?php esc_html_e( 'Set the options in the block sidebar — the preview updates live in the editor', 'linknacional-file-browser' ); ?></li>
+					<li><?php esc_html_e( 'Publish', 'linknacional-file-browser' ); ?></li>
+				</ol>
+				<p class="lkn-fb-muted"><?php esc_html_e( 'The block shows the real library in the editor: open folders and preview files before publishing.', 'linknacional-file-browser' ); ?></p>
+
+				<h3><i class="fas fa-code"></i> <?php esc_html_e( 'With the shortcode', 'linknacional-file-browser' ); ?></h3>
 				<ol>
 					<li><?php esc_html_e( 'Copy the shortcode below', 'linknacional-file-browser' ); ?></li>
-					<li><?php esc_html_e( 'Open the page or post where you want the browser', 'linknacional-file-browser' ); ?></li>
 					<li><?php esc_html_e( 'Add a shortcode block in your editor', 'linknacional-file-browser' ); ?></li>
 					<li><?php esc_html_e( 'Paste the shortcode and publish', 'linknacional-file-browser' ); ?></li>
 				</ol>
@@ -215,29 +225,30 @@ $linknacional_filebrowser_extensions = isset( $data['allowed_extensions'] ) ? $d
 			</div>
 
 			<div class="lkn-fb-card">
+				<h2><i class="fas fa-lightbulb"></i> <?php esc_html_e( 'Tips', 'linknacional-file-browser' ); ?></h2>
+				<ul class="lkn-fb-tips">
+					<li><i class="fas fa-cubes"></i> <?php esc_html_e( 'Use the Document Library block to place the library with a live preview in the editor.', 'linknacional-file-browser' ); ?></li>
+					<li><i class="fas fa-cloud-arrow-up"></i> <?php esc_html_e( 'Drag & drop several files onto the upload area to upload them at once.', 'linknacional-file-browser' ); ?></li>
+					<li><i class="fas fa-arrows-up-down-left-right"></i> <?php esc_html_e( 'Drag a file or folder onto another folder to move it.', 'linknacional-file-browser' ); ?></li>
+					<li><i class="fas fa-ellipsis"></i> <?php esc_html_e( 'Use the ⋯ menu on each item to open, download, rename, copy the link, or delete.', 'linknacional-file-browser' ); ?></li>
+					<li><i class="fas fa-square-check"></i> <?php esc_html_e( 'Tick the checkboxes to run bulk actions.', 'linknacional-file-browser' ); ?></li>
+				</ul>
+			</div>
+
+			<div class="lkn-fb-card lkn-fb-card--wide">
 				<h2><i class="fas fa-sliders"></i> <?php esc_html_e( 'Shortcode attributes', 'linknacional-file-browser' ); ?></h2>
 				<table class="lkn-fb-table">
 					<thead><tr><th><?php esc_html_e( 'Attribute', 'linknacional-file-browser' ); ?></th><th><?php esc_html_e( 'Default', 'linknacional-file-browser' ); ?></th><th><?php esc_html_e( 'Description', 'linknacional-file-browser' ); ?></th></tr></thead>
 					<tbody>
 						<tr><td><code>folder_id</code></td><td><code>0</code></td><td><?php esc_html_e( 'Folder to open on load.', 'linknacional-file-browser' ); ?></td></tr>
-						<tr><td><code>root</code></td><td><code>0</code></td><td><?php esc_html_e( 'Folder id, name, or path used as the tree root (e.g. root="Projects"). Everything outside it is hidden.', 'linknacional-file-browser' ); ?></td></tr>
-						<tr><td><code>exclude</code></td><td><code>[]</code></td><td><?php esc_html_e( 'Comma-separated folder names to hide (case-insensitive), e.g. exclude="Drafts,Archive".', 'linknacional-file-browser' ); ?></td></tr>
+						<tr><td><code>root</code></td><td><code>—</code></td><td><?php esc_html_e( 'Folder id, name, or path used as the tree root (e.g. root="Projects"). Everything outside it is hidden.', 'linknacional-file-browser' ); ?></td></tr>
+						<tr><td><code>exclude</code></td><td><code>—</code></td><td><?php esc_html_e( 'Comma-separated folder names to hide (case-insensitive), e.g. exclude="Drafts,Archive".', 'linknacional-file-browser' ); ?></td></tr>
 						<tr><td><code>show_search</code></td><td><code>true</code></td><td><?php esc_html_e( 'Show the search box.', 'linknacional-file-browser' ); ?></td></tr>
 						<tr><td><code>show_breadcrumb</code></td><td><code>true</code></td><td><?php esc_html_e( 'Show the breadcrumb trail.', 'linknacional-file-browser' ); ?></td></tr>
 						<tr><td><code>show_folder_tree</code></td><td><code>true</code></td><td><?php esc_html_e( 'Show the folder sidebar.', 'linknacional-file-browser' ); ?></td></tr>
 						<tr><td><code>layout</code></td><td><code>grid</code></td><td><?php esc_html_e( 'grid or list.', 'linknacional-file-browser' ); ?></td></tr>
 					</tbody>
 				</table>
-			</div>
-
-			<div class="lkn-fb-card">
-				<h2><i class="fas fa-lightbulb"></i> <?php esc_html_e( 'Tips', 'linknacional-file-browser' ); ?></h2>
-				<ul class="lkn-fb-tips">
-					<li><i class="fas fa-cloud-arrow-up"></i> <?php esc_html_e( 'Drag & drop several files onto the upload area to upload them at once.', 'linknacional-file-browser' ); ?></li>
-					<li><i class="fas fa-arrows-up-down-left-right"></i> <?php esc_html_e( 'Drag a file or folder onto another folder to move it.', 'linknacional-file-browser' ); ?></li>
-					<li><i class="fas fa-ellipsis"></i> <?php esc_html_e( 'Use the ⋯ menu on each item to open, download, rename, copy the link, or delete.', 'linknacional-file-browser' ); ?></li>
-					<li><i class="fas fa-square-check"></i> <?php esc_html_e( 'Tick the checkboxes to run bulk actions.', 'linknacional-file-browser' ); ?></li>
-				</ul>
 			</div>
 		</div>
 	</section>

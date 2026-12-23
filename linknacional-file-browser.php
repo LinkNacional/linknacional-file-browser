@@ -8,10 +8,10 @@
  * @package           LinkNacional_Filebrowser
  *
  * @wordpress-plugin
- * Plugin Name:       Link Nacional File Browser
+ * Plugin Name:       Document Library – File Browser
  * Plugin URI:        https://www.linknacional.com.br
- * Description:       Create your folder structure and display it on the frontend.
- * Version:           1.1.1
+ * Description:       Document library with a Gutenberg block and shortcode: nested folders, PDF and Office viewer, and temporary share links.
+ * Version:           2.0.0
  * Requires at least: 6.0
  * Requires PHP:      8.2
  * Author:            Link Nacional
@@ -30,7 +30,7 @@ if ( ! defined( 'WPINC' ) ) {
 /**
  * Currently plugin version.
  */
-define( 'LINKNACIONAL_FILEBROWSER_VERSION', '1.1.1' );
+define( 'LINKNACIONAL_FILEBROWSER_VERSION', '2.0.0' );
 define( 'LINKNACIONAL_FILEBROWSER_PLUGIN_NAME', 'linknacional-file-browser' );
 
 /**

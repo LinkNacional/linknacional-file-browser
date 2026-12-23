@@ -1,0 +1,55 @@
+.lnfb-block-editor .lnfb-editor-loading-box {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 220px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.lnfb-block-editor .lnfb-editor-loading-veil {
+	position: relative;
+}
+
+.lnfb-block-editor .lnfb-editor-loading-overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 6px;
+	background: rgba(255, 255, 255, .72);
+}
+
+.lnfb-block-editor .lnfb-editor-loading {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	padding: 32px 16px;
+	color: #646970;
+	font-size: 13px;
+}
+
+.lnfb-block-editor .lnfb-editor-spinner {
+	display: block;
+	width: 26px;
+	height: 26px;
+	border: 3px solid #dcdcde;
+	border-top-color: #2271b1;
+	border-radius: 50%;
+	animation: lnfb-editor-spin .8s linear infinite;
+}
+
+@keyframes lnfb-editor-spin {
+	to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lnfb-block-editor .lnfb-editor-spinner {
+		animation: none;
+	}
+}

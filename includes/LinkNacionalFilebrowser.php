@@ -5,6 +5,7 @@ namespace LinkNacional\Filebrowser\Includes;
 use LinkNacional\Filebrowser\Includes\LinkNacionalFilebrowserLoader;
 use LinkNacional\Filebrowser\Includes\LinkNacionalFilebrowserActivator;
 use LinkNacional\Filebrowser\Admin\LinkNacionalFilebrowserAdmin;
+use LinkNacional\Filebrowser\Admin\LinkNacionalFilebrowserDeactivationFeedback;
 use LinkNacional\Filebrowser\Public\LinkNacionalFilebrowserPublic;
 
 class LinkNacionalFilebrowser {
@@ -17,7 +18,7 @@ class LinkNacionalFilebrowser {
 		if ( defined( 'LINKNACIONAL_FILEBROWSER_VERSION' ) ) {
 			$this->version = LINKNACIONAL_FILEBROWSER_VERSION;
 		} else {
-			$this->version = '1.1.1';
+			$this->version = '2.0.0';
 		}
 		$this->plugin_name = 'linknacional-file-browser';
 
@@ -44,6 +45,11 @@ class LinkNacionalFilebrowser {
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_styles' );
 		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts' );
 		$this->loader->add_action( 'admin_menu', $plugin_admin, 'add_admin_menu' );
+
+		$deactivation_feedback = new LinkNacionalFilebrowserDeactivationFeedback();
+		$this->loader->add_action( 'admin_enqueue_scripts', $deactivation_feedback, 'enqueue_assets' );
+		$this->loader->add_action( 'admin_footer-plugins.php', $deactivation_feedback, 'render_popup' );
+		$this->loader->add_action( 'wp_ajax_' . LinkNacionalFilebrowserDeactivationFeedback::AJAX_ACTION, $deactivation_feedback, 'submit_ajax' );
 		$this->loader->add_action( 'wp_ajax_linknacional_create_folder', $plugin_admin, 'create_folder_ajax' );
 		$this->loader->add_action( 'wp_ajax_linknacional_upload_file', $plugin_admin, 'upload_file_ajax' );
 		$this->loader->add_action( 'wp_ajax_linknacional_delete_folder', $plugin_admin, 'delete_folder_ajax' );
@@ -74,6 +80,10 @@ class LinkNacionalFilebrowser {
 		$plugin_public = new LinkNacionalFilebrowserPublic( $this->get_plugin_name(), $this->get_version() );
 
 		$this->loader->add_action( 'init', $plugin_public, 'register_shortcode' );
+
+		$plugin_blocks = new LinkNacionalFilebrowserBlocks( $plugin_public );
+		$this->loader->add_action( 'init', $plugin_blocks, 'register_blocks' );
+		$this->loader->add_action( 'enqueue_block_assets', $plugin_blocks, 'enqueue_editor_preview_assets' );
 		$this->loader->add_action( 'wp_ajax_linknacional_frontend_get_contents', $plugin_public, 'get_folder_contents_frontend' );
 		$this->loader->add_action( 'wp_ajax_nopriv_linknacional_frontend_get_contents', $plugin_public, 'get_folder_contents_frontend' );
 		$this->loader->add_action( 'wp_ajax_linknacional_frontend_get_all_folders', $plugin_public, 'get_all_folders_frontend' );

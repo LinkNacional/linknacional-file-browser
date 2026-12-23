@@ -249,7 +249,13 @@ class LinkNacionalFilebrowserPublic {
 		add_shortcode( 'linkn_filebrowser', array( $this, 'render_filebrowser_shortcode' ) );
 	}
 
-	public function render_filebrowser_shortcode( $atts ) {
+	/**
+	 * Enqueue the public CSS/JS and localized strings.
+	 *
+	 * Shared by the shortcode, the Gutenberg block preview (editor canvas)
+	 * and the token-protected standalone viewer.
+	 */
+	public function enqueue_public_assets() {
 		wp_enqueue_script( 'linknacional-filebrowser-fontawesome', LINKNACIONAL_FILEBROWSER_PLUGIN_URL . 'assets/js/compiled/fontawesome.compiled.js', array(), LINKNACIONAL_FILEBROWSER_VERSION, false );
 		wp_enqueue_style( $this->plugin_name, LINKNACIONAL_FILEBROWSER_PLUGIN_URL . 'public/css/linknacional-filebrowser-public.css', array(), LINKNACIONAL_FILEBROWSER_VERSION, 'all' );
 		wp_enqueue_script( 'linknacional-filebrowser-pdfjs', LINKNACIONAL_FILEBROWSER_PLUGIN_URL . 'assets/js/compiled/pdfjs.compiled.js', array(), LINKNACIONAL_FILEBROWSER_VERSION, false );
@@ -322,6 +328,10 @@ class LinkNacionalFilebrowserPublic {
 			'ai_url'              => esc_html__( 'URL', 'linknacional-file-browser' ),
 			'ai_description'      => esc_html__( 'Description', 'linknacional-file-browser' ),
 		));
+	}
+
+	public function render_filebrowser_shortcode( $atts ) {
+		$this->enqueue_public_assets();
 
 		$atts = shortcode_atts( array(
 			'folder_id' => 0,

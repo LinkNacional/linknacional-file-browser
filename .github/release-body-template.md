@@ -1,8 +1,8 @@
-# Link Nacional File Browser
+# Document Library – File Browser
 
 Contribuidores: linknacional
 Link: https://www.linknacional.com.br/wordpress/
-Tags: file-browser, file-manager, documents, upload, folders
+Tags: document-library, file-browser, documents, pdf-viewer, folders
 Testado até: ${TESTED_UP}
 Versão estável: ${STABLE_TAG}
 Licença: GPLv2 ou posterior
@@ -13,7 +13,7 @@ Um plugin completo de navegador de arquivos com sistema de pastas hierárquicas 
 
 ## Descrição
 
-O Link Nacional File Browser é um plugin WordPress que permite criar e gerenciar um sistema de arquivos hierárquico completo. Oferece uma interface administrativa para organizar arquivos em pastas e um shortcode para exibir o navegador de arquivos no frontend.
+O Document Library é um plugin WordPress que permite criar e gerenciar um sistema de arquivos hierárquico completo. Oferece uma interface administrativa para organizar arquivos em pastas e um shortcode para exibir o navegador de arquivos no frontend.
 
 **Principais Recursos:**
 
