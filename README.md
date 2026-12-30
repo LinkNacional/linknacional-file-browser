@@ -1,6 +1,6 @@
 # WordPress Plugin Navegador de Arquivos
 
-O [plugin](https://www.linknacional.com.br/wordpress/plugins/) grátis para [WordPress](https://www.linknacional.com.br/wordpress/) Navegador de Arquivos é moderno e utilizado para organizaçãode de arquivos com interface intuitiva e funcionalidades avançadas. Muito útil para listar documentos de PDFs, Planilhas, arquivos para download direto no seu site WordPress.
+O [plugin](https://www.linknacional.com/wordpress/plugins/) grátis para [WordPress](https://www.linknacional.com/wordpress/) Navegador de Arquivos é moderno e utilizado para organizaçãode de arquivos com interface intuitiva e funcionalidades avançadas. Muito útil para listar documentos de PDFs, Planilhas, arquivos para download direto no seu site WordPress.
 
 ## 🚀 Características
 
@@ -104,7 +104,7 @@ Use qualquer um dos shortcodes acima em páginas ou posts para exibir o navegado
 
 ## 🤝 Contribuição
 
-Mais um plugin desenvolvido pela [Link Nacional](https://www.linknacional.com.br/)
+Mais um plugin desenvolvido pela [Link Nacional](https://www.linknacional.com/)
 
 ## 📄 Licença
 
@@ -113,8 +113,8 @@ GPL v2 ou posterior - veja [LICENSE.txt](LICENSE.txt) para detalhes.
 ## 🔗 Links
 
 - [Download do plugin](https://github.com/LinkNacional/linknacional-file-browser/releases/)
-- [Documentação](https://www.linknacional.com.br/wordpress/plugins/)
-- [Suporte](https://www.linknacional.com.br/wordpress/suporte/)
+- [Documentação](https://www.linknacional.com/wordpress/plugins/)
+- [Suporte](https://www.linknacional.com/wordpress/suporte/)
 
 ---
 

@@ -12,7 +12,7 @@ Turn WordPress into a document library with a Gutenberg block or shortcode: fold
 
 == Description ==
 
-Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress/) site into a searchable document library. Organize PDF, Word, Excel, PowerPoint, OpenDocument and image files into nested folders, upload them with drag and drop, and display the whole library on the frontend with the **Document Library block** (live, interactive preview in the editor) or the `[linkn_filebrowser]` shortcode.
+Document Library turns any [WordPress](https://www.linknacional.com/wordpress/) site into a searchable document library. Organize PDF, Word, Excel, PowerPoint, OpenDocument and image files into nested folders, upload them with drag and drop, and display the whole library on the frontend with the **Document Library block** (live, interactive preview in the editor) or the `[linkn_filebrowser]` shortcode.
 
 **Use it for:**
 
@@ -49,7 +49,7 @@ Document Library turns any [WordPress](https://www.linknacional.com.br/wordpress
 == Installation ==
 
 1. Upload the plugin to the `/wp-content/plugins/linknacional-file-browser/` directory
-2. Activate the plugin through the 'Plugins' menu in [WordPress](https://www.linknacional.com.br/wordpress/)
+2. Activate the plugin through the 'Plugins' menu in [WordPress](https://www.linknacional.com/wordpress/)
 3. The plugin will automatically create the required database tables
 4. Go to 'Document Library' in the admin menu to start organizing your files
 5. Add the Document Library block to any page, or place the `[linkn_filebrowser]` shortcode
@@ -120,8 +120,8 @@ This plugin sends an optional deactivation feedback to the Link Nacional API whe
 * Service: Link Nacional Feedback API — https://api.linknacional.com/v2/feedback
 * Data sent (only on submit): plugin slug, selected reason, message text, email address (if the user fills it in), plugin version and the site URL.
 * When: only after the user clicks “Send feedback and deactivate” or “Deactivate without feedback”. The skip button sends only the plugin slug, the reason "deactivated_without_feedback", the plugin version and the site URL; no message or email is sent.
-* Service terms: https://www.linknacional.com.br/termos-de-uso/
-* Privacy policy: https://www.linknacional.com.br/politica-de-privacidade/
+* Service terms: https://www.linknacional.com/politicas/
+* Privacy policy: https://www.linknacional.com/politicas/
 
 == Screenshots ==
 
@@ -202,7 +202,7 @@ Files are stored in `/wp-content/uploads/linknacional-filebrowser/`
 
 For technical support, contact us:
 * Email: contato@linknacional.com
-* Website: https://www.linknacional.com.br
+* Website: https://www.linknacional.com
 
 == License ==
 
@@ -217,4 +217,4 @@ New Gutenberg block with interactive editor preview, refreshed admin Help tab, a
 ODT/ODS/ODP/RTF uploads, viewer share links with automatic token cleanup, a Copy for AI button, and Plugin Check fixes.
 
 = 1.0.0 - 2026-07-27 =
-* Documentation update and [WordPress](https://www.linknacional.com.br/wordpress/) coding standards compliance. No breaking changes.
+* Documentation update and [WordPress](https://www.linknacional.com/wordpress/) coding standards compliance. No breaking changes.

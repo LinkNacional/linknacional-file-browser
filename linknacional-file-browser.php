@@ -3,19 +3,19 @@
 /**
  * The plugin bootstrap file
  *
- * @link              https://www.linknacional.com.br
+ * @link              https://www.linknacional.com
  * @since             1.0.0
  * @package           LinkNacional_Filebrowser
  *
  * @wordpress-plugin
  * Plugin Name:       Document Library – File Browser
- * Plugin URI:        https://www.linknacional.com.br
+ * Plugin URI:        https://www.linknacional.com
  * Description:       Document library with a Gutenberg block and shortcode: nested folders, PDF and Office viewer, and temporary share links.
  * Version:           2.0.0
  * Requires at least: 6.0
  * Requires PHP:      8.2
  * Author:            Link Nacional
- * Author URI:        https://www.linknacional.com.br/
+ * Author URI:        https://www.linknacional.com/
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       linknacional-file-browser

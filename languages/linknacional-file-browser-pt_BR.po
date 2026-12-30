@@ -23,8 +23,8 @@ msgstr "Document Library – File Browser"
 
 #. Plugin URI of the plugin
 #: linknacional-file-browser.php:12
-msgid "https://www.linknacional.com.br"
-msgstr "https://www.linknacional.com.br"
+msgid "https://www.linknacional.com"
+msgstr "https://www.linknacional.com"
 
 #. Description of the plugin
 #: linknacional-file-browser.php:13
@@ -39,8 +39,8 @@ msgstr "Link Nacional"
 
 #. Author URI of the plugin
 #: linknacional-file-browser.php:18
-msgid "https://www.linknacional.com.br/"
-msgstr "https://www.linknacional.com.br/"
+msgid "https://www.linknacional.com/"
+msgstr "https://www.linknacional.com/"
 
 #: admin/LinkNacionalFilebrowserAdmin.php:37
 msgid "Settings"

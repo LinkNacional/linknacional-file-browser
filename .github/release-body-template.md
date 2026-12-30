@@ -1,7 +1,7 @@
 # Document Library – File Browser
 
 Contribuidores: linknacional
-Link: https://www.linknacional.com.br/wordpress/
+Link: https://www.linknacional.com/wordpress/
 Tags: document-library, file-browser, documents, pdf-viewer, folders
 Testado até: ${TESTED_UP}
 Versão estável: ${STABLE_TAG}
